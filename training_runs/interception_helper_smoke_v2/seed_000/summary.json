@@ -1,0 +1,16 @@
+{
+  "final_model": "training_runs/interception_helper_smoke_v2/seed_000/final_main.zip",
+  "main_policy_reset": false,
+  "opponent_sample_counts": {
+    "current_policy": 4,
+    "historical_snapshot": 18,
+    "latest_snapshot": 31,
+    "random_policy": 5
+  },
+  "opponent_snapshots": 3,
+  "output_directory": "training_runs/interception_helper_smoke_v2/seed_000",
+  "runtime_seconds": 4.343466116115451,
+  "training_epochs": 10,
+  "training_steps": 640,
+  "trajectory_directory": "training_runs/interception_helper_smoke_v2/seed_000/trajectories"
+}

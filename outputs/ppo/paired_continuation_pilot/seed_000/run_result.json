@@ -1,0 +1,850 @@
+{
+  "best_selection_score": 0.7749999999999999,
+  "completed_new_rounds": 2,
+  "latest_evaluation": {
+    "earlier_checkpoint_evaluation": {
+      "seed_000_round_0002": {
+        "ppo_a_vs_ppo_a": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7250000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_a_vs_ppo_b": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.125,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7250000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_b_vs_ppo_a": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7250000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_b_vs_ppo_b": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7250000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        }
+      },
+      "seed_000_round_0003": {
+        "ppo_a_vs_ppo_a": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7500000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_a_vs_ppo_b": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7500000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_b_vs_ppo_a": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.125,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7500000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        },
+        "ppo_b_vs_ppo_b": {
+          "current_score_rate": 1.0,
+          "details": {
+            "diagnostic_counts": {
+              "clipped_target_events": 0,
+              "clustered_formation_rate": 0.0,
+              "server_backline_violations": 0,
+              "setup_boundary_value_rate": 0.0,
+              "target_clipping_rate": 0.0,
+              "target_events": 4,
+              "unique_realized_serve_targets": 4
+            },
+            "mean_decisions_per_rally": 2.0,
+            "mean_rally_seconds": 0.7500000000000001,
+            "mean_successful_contacts": {
+              "ppo_a": 0.0,
+              "ppo_b": 0.0
+            },
+            "physical_side_and_serve_splits": {
+              "ppo_a|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_a|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 1.0
+              },
+              "ppo_b|side_A|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_A|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_0": {
+                "rallies": 1,
+                "score_rate": 0.0
+              },
+              "ppo_b|side_B|serving_1": {
+                "rallies": 1,
+                "score_rate": 0.0
+              }
+            },
+            "ppo_a_score_rate": 1.0,
+            "ppo_a_scores": 4,
+            "ppo_b_score_rate": 0.0,
+            "ppo_b_scores": 0,
+            "rallies": 4,
+            "successful_contacts": {},
+            "termination_reasons": {
+              "ball_landed_in": 2,
+              "serve_failed_to_cross_net": 2
+            },
+            "timeout_rate": 0.0,
+            "timeouts": 0
+          },
+          "reference_score_rate": 0.0,
+          "timeout_rate": 0.0
+        }
+      }
+    },
+    "exploit_diagnostics": [
+      {
+        "classification": "policy_degeneracy",
+        "evidence": {
+          "mean_successful_contacts_both_teams": 0.0,
+          "serve_failure_rate": 0.0,
+          "serve_score_asymmetry": 1.0
+        },
+        "name": "degenerate_serve_loop",
+        "reward_changed": false
+      },
+      {
+        "classification": "policy_degeneracy_or_rule_bug_review",
+        "evidence": {
+          "rate": 1.0,
+          "reason": "ball_landed_in"
+        },
+        "name": "repetitive_rule_outcome",
+        "reward_changed": false
+      }
+    ],
+    "paired": {
+      "diagnostic_counts": {
+        "clipped_target_events": 0,
+        "clustered_formation_rate": 0.0,
+        "server_backline_violations": 0,
+        "setup_boundary_value_rate": 0.0,
+        "target_clipping_rate": 0.0,
+        "target_events": 4,
+        "unique_realized_serve_targets": 4
+      },
+      "mean_decisions_per_rally": 2.0,
+      "mean_rally_seconds": 0.8000000000000002,
+      "mean_successful_contacts": {
+        "ppo_a": 0.0,
+        "ppo_b": 0.0
+      },
+      "physical_side_and_serve_splits": {
+        "ppo_a|side_A|serving_0": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_A|serving_1": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_a|side_B|serving_0": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_B|serving_1": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_A|serving_0": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_A|serving_1": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_B|serving_0": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_B|serving_1": {
+          "rallies": 1,
+          "score_rate": 1.0
+        }
+      },
+      "ppo_a_score_rate": 0.5,
+      "ppo_a_scores": 2,
+      "ppo_b_score_rate": 0.5,
+      "ppo_b_scores": 2,
+      "rallies": 4,
+      "successful_contacts": {},
+      "termination_reasons": {
+        "ball_landed_in": 4
+      },
+      "timeout_rate": 0.0,
+      "timeouts": 0
+    },
+    "paired_round": 4,
+    "ppo_a_timesteps": 3072,
+    "ppo_b_timesteps": 3072,
+    "robustness_components": {
+      "earlier_pair_mean_score_rate": 1.0,
+      "non_timeout_rate": 1.0,
+      "paired_balance": 1.0,
+      "scripted_mean_score_rate": 0.5,
+      "serve_asymmetry": 1.0,
+      "serve_symmetry": 0.0,
+      "side_asymmetry": 0.0,
+      "side_symmetry": 1.0
+    },
+    "scripted": {
+      "ppo_a_vs_chaser": {
+        "mean_rally_seconds": 1.0000000000000002,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_random": {
+        "mean_rally_seconds": 1.1500000000000004,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_tactical": {
+        "mean_rally_seconds": 1.0250000000000004,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_chaser": {
+        "mean_rally_seconds": 1.0000000000000002,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_random": {
+        "mean_rally_seconds": 0.9000000000000001,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_tactical": {
+        "mean_rally_seconds": 1.0250000000000004,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 2,
+        "rallies": 4,
+        "side_splits": {
+          "A": {
+            "rallies": 2,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 2,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 4
+        },
+        "timeout_rate": 0.0
+      }
+    },
+    "selection_rule": "0.25 balance + 0.25 scripted + 0.20 earlier pairs + 0.10 non-timeout + 0.10 side symmetry + 0.10 serve symmetry",
+    "selection_score": 0.7749999999999999,
+    "training_reward_summary": {
+      "ppo_a": {
+        "episodes": 176,
+        "mean_episode_reward": 0.24193181829865684,
+        "reward_components": {
+          "conceded_mean": -0.2528409090909091,
+          "conceded_sum": -44.5,
+          "contact_mean": 0.00022727272727272727,
+          "contact_sum": 0.04,
+          "scoring_mean": 0.4943181818181818,
+          "scoring_sum": 87.0
+        },
+        "score_rate": 0.4943181818181818,
+        "side_serve_splits": {
+          "side_A|serving_0": {
+            "episodes": 47,
+            "score_rate": 0.5319148936170213
+          },
+          "side_A|serving_1": {
+            "episodes": 39,
+            "score_rate": 0.38461538461538464
+          },
+          "side_B|serving_0": {
+            "episodes": 41,
+            "score_rate": 0.6097560975609756
+          },
+          "side_B|serving_1": {
+            "episodes": 49,
+            "score_rate": 0.4489795918367347
+          }
+        }
+      },
+      "ppo_b": {
+        "episodes": 182,
+        "mean_episode_reward": 0.1595604395555271,
+        "reward_components": {
+          "conceded_mean": -0.2802197802197802,
+          "conceded_sum": -51.0,
+          "contact_mean": 0.0,
+          "contact_sum": 0.0,
+          "scoring_mean": 0.43956043956043955,
+          "scoring_sum": 80.0
+        },
+        "score_rate": 0.43956043956043955,
+        "side_serve_splits": {
+          "side_A|serving_0": {
+            "episodes": 43,
+            "score_rate": 0.4186046511627907
+          },
+          "side_A|serving_1": {
+            "episodes": 40,
+            "score_rate": 0.325
+          },
+          "side_B|serving_0": {
+            "episodes": 54,
+            "score_rate": 0.6111111111111112
+          },
+          "side_B|serving_1": {
+            "episodes": 45,
+            "score_rate": 0.35555555555555557
+          }
+        }
+      }
+    }
+  },
+  "output_directory": "outputs/ppo/paired_continuation_pilot/seed_000",
+  "paired_rounds": 2,
+  "pause_diagnosis": null,
+  "ppo_a_timesteps": 3072,
+  "ppo_b_timesteps": 3072,
+  "progression_paused": false,
+  "runtime_seconds": 15.530388807877898,
+  "seed": 0,
+  "selected_paired_round": 4,
+  "start_round": 2
+}

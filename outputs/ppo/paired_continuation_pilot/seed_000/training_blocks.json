@@ -1,0 +1,50 @@
+[
+  {
+    "active_identity": "ppo_a",
+    "active_timesteps_after": 2560,
+    "active_timesteps_before": 2048,
+    "block_index": 5,
+    "opponent_identity": "ppo_b",
+    "opponent_source": "current_paired_ppo",
+    "opponent_timesteps_after": 2048,
+    "opponent_timesteps_before": 2048,
+    "paired_round": 3,
+    "seed": 35000
+  },
+  {
+    "active_identity": "ppo_b",
+    "active_timesteps_after": 2560,
+    "active_timesteps_before": 2048,
+    "block_index": 6,
+    "opponent_identity": "ppo_a",
+    "opponent_source": "current_paired_ppo",
+    "opponent_timesteps_after": 2560,
+    "opponent_timesteps_before": 2560,
+    "paired_round": 3,
+    "seed": 36000
+  },
+  {
+    "active_identity": "ppo_a",
+    "active_timesteps_after": 3072,
+    "active_timesteps_before": 2560,
+    "block_index": 7,
+    "opponent_identity": "ppo_b",
+    "opponent_source": "current_paired_ppo",
+    "opponent_timesteps_after": 2560,
+    "opponent_timesteps_before": 2560,
+    "paired_round": 4,
+    "seed": 47000
+  },
+  {
+    "active_identity": "ppo_b",
+    "active_timesteps_after": 3072,
+    "active_timesteps_before": 2560,
+    "block_index": 8,
+    "opponent_identity": "ppo_a",
+    "opponent_source": "current_paired_ppo",
+    "opponent_timesteps_after": 3072,
+    "opponent_timesteps_before": 3072,
+    "paired_round": 4,
+    "seed": 48000
+  }
+]

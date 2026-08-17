@@ -1,0 +1,908 @@
+{
+  "game_count": 50,
+  "target_score": 21,
+  "seed_start": 0,
+  "seed_end": 49,
+  "opening_courts": {
+    "A": 19,
+    "B": 31
+  },
+  "winners": {
+    "A": 25,
+    "B": 25
+  },
+  "opening_team_wins": 26,
+  "opening_team_losses": 24,
+  "opening_team_win_rate": 0.52,
+  "opening_winner_correlation": 0.04120428217151646,
+  "failed_contacts": {
+    "receiver": 1374,
+    "setter": 292,
+    "attacker": 117
+  },
+  "attack_out_points": 0,
+  "point_reasons": {
+    "missed_attack": 117,
+    "missed_receive": 1374,
+    "missed_set": 292
+  },
+  "scorelines": {
+    "10-21": 1,
+    "11-21": 3,
+    "12-21": 3,
+    "13-21": 2,
+    "14-21": 2,
+    "15-21": 1,
+    "16-21": 1,
+    "17-21": 1,
+    "19-21": 1,
+    "20-21": 7,
+    "21-10": 1,
+    "21-11": 2,
+    "21-12": 1,
+    "21-13": 2,
+    "21-14": 1,
+    "21-15": 3,
+    "21-16": 3,
+    "21-17": 4,
+    "21-18": 2,
+    "21-19": 4,
+    "21-7": 1,
+    "21-9": 1,
+    "3-21": 1,
+    "8-21": 1,
+    "9-21": 1
+  },
+  "games": [
+    {
+      "seed": 0,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 19
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 27,
+        "setter": 8,
+        "attacker": 5
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 643.8
+    },
+    {
+      "seed": 1,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 13,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 26,
+        "setter": 5,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 507.283333333
+    },
+    {
+      "seed": 2,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 32,
+        "setter": 6,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 590.916666666
+    },
+    {
+      "seed": 3,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 13
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 26,
+        "setter": 5,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 527.9
+    },
+    {
+      "seed": 4,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 17
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 31,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 550.566666666
+    },
+    {
+      "seed": 5,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 31,
+        "setter": 7,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 621.566666666
+    },
+    {
+      "seed": 6,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 11,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 6,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 522.983333333
+    },
+    {
+      "seed": 7,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 32,
+        "setter": 6,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 630.233333333
+    },
+    {
+      "seed": 8,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 11
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 24,
+        "setter": 5,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 529.266666667
+    },
+    {
+      "seed": 9,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 13
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 28,
+        "setter": 6,
+        "attacker": 0
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 525.033333333
+    },
+    {
+      "seed": 10,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 19
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 6,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 619.066666666
+    },
+    {
+      "seed": 11,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 3,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 19,
+        "setter": 2,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 366.9
+    },
+    {
+      "seed": 12,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 19,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 7,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 549.9
+    },
+    {
+      "seed": 13,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 12
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 26,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 538.366666667
+    },
+    {
+      "seed": 14,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 11,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 20,
+        "setter": 8,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 500.1
+    },
+    {
+      "seed": 15,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 13,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 6,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 503.95
+    },
+    {
+      "seed": 16,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 14,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 8,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 506.066666667
+    },
+    {
+      "seed": 17,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 14,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 24,
+        "setter": 8,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 521.9
+    },
+    {
+      "seed": 18,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 17,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 6,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 574.766666666
+    },
+    {
+      "seed": 19,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 15
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 6,
+        "attacker": 0
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 675.583333333
+    },
+    {
+      "seed": 20,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 9,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 4,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 429.616666667
+    },
+    {
+      "seed": 21,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 18
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 32,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 518.6
+    },
+    {
+      "seed": 22,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 16
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 9,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 596.866666666
+    },
+    {
+      "seed": 23,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 11,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 24,
+        "setter": 8,
+        "attacker": 0
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 483.316666667
+    },
+    {
+      "seed": 24,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 17
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 29,
+        "setter": 8,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 616.733333333
+    },
+    {
+      "seed": 25,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 35,
+        "setter": 4,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 561.1
+    },
+    {
+      "seed": 26,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 9
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 21,
+        "setter": 6,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 522.466666667
+    },
+    {
+      "seed": 27,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 12,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 28,
+        "setter": 4,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 495.433333333
+    },
+    {
+      "seed": 28,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 35,
+        "setter": 3,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 648.4
+    },
+    {
+      "seed": 29,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 12,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 25,
+        "setter": 4,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 539.383333333
+    },
+    {
+      "seed": 30,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 19
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 29,
+        "setter": 6,
+        "attacker": 5
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 565.266666666
+    },
+    {
+      "seed": 31,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 18
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 8,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 606.283333333
+    },
+    {
+      "seed": 32,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 15
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 27,
+        "setter": 5,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 626.616666666
+    },
+    {
+      "seed": 33,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 16,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 24,
+        "setter": 9,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 574.55
+    },
+    {
+      "seed": 34,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 11
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 27,
+        "setter": 4,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 464.933333333
+    },
+    {
+      "seed": 35,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 17
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 29,
+        "setter": 5,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 550.433333333
+    },
+    {
+      "seed": 36,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 15
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 30,
+        "setter": 3,
+        "attacker": 3
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 526.216666667
+    },
+    {
+      "seed": 37,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 10,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 23,
+        "setter": 7,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 561.3
+    },
+    {
+      "seed": 38,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 32,
+        "setter": 7,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 616.466666666
+    },
+    {
+      "seed": 39,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 15,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 29,
+        "setter": 6,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 536.266666667
+    },
+    {
+      "seed": 40,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 19
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 33,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 618.55
+    },
+    {
+      "seed": 41,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 16
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 28,
+        "setter": 7,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 619.216666666
+    },
+    {
+      "seed": 42,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 17
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 31,
+        "setter": 6,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 482.366666667
+    },
+    {
+      "seed": 43,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 12,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 28,
+        "setter": 3,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 479.983333333
+    },
+    {
+      "seed": 44,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 7
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 21,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 481.75
+    },
+    {
+      "seed": 45,
+      "opening_receiving_team": "B",
+      "winner": "B",
+      "score": {
+        "A": 8,
+        "B": 21
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 21,
+        "setter": 7,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 421.716666667
+    },
+    {
+      "seed": 46,
+      "opening_receiving_team": "B",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 16
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 27,
+        "setter": 8,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 523.033333333
+    },
+    {
+      "seed": 47,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 10
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 20,
+        "setter": 7,
+        "attacker": 4
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 570.466666666
+    },
+    {
+      "seed": 48,
+      "opening_receiving_team": "A",
+      "winner": "B",
+      "score": {
+        "A": 20,
+        "B": 21
+      },
+      "opening_team_won": false,
+      "failed_contacts": {
+        "receiver": 37,
+        "setter": 3,
+        "attacker": 1
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 593.65
+    },
+    {
+      "seed": 49,
+      "opening_receiving_team": "A",
+      "winner": "A",
+      "score": {
+        "A": 21,
+        "B": 14
+      },
+      "opening_team_won": true,
+      "failed_contacts": {
+        "receiver": 28,
+        "setter": 5,
+        "attacker": 2
+      },
+      "attack_out_points": 0,
+      "simulated_seconds": 454.416666667
+    }
+  ]
+}

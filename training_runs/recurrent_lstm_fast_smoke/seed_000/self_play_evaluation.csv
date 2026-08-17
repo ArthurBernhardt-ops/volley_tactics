@@ -1,0 +1,4 @@
+epoch,opponent_id,rallies,wins,losses,draws,win_rate,timeout_rate,points_scored,points_conceded,mean_rally_seconds,successful_contacts,successful_passes,successful_attacks
+10,snapshot_epoch_0000,16,8,8,0,0.5,0.0,8,8,4.1875,0,0,0
+10,snapshot_epoch_0005,16,8,8,0,0.5,0.0,8,8,4.28125,0,0,0
+10,snapshot_epoch_0010,16,8,8,0,0.5,0.0,8,8,4.0625,0,0,0

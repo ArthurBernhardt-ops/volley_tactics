@@ -1,0 +1,41 @@
+[
+  {
+    "actor_hidden_state_norm": 0.7442609500139952,
+    "actor_loss": 4.842877388000488e-08,
+    "actor_lstm_gradient_norm": 0.0021891610231250525,
+    "approximate_kl": 0.0,
+    "chronological_sequences": 2,
+    "clip_fraction": 0.0,
+    "critic_hidden_state_norm": 0.771847615018487,
+    "critic_loss": 0.24170011281967163,
+    "critic_lstm_gradient_norm": 0.11610715836286545,
+    "draws": 0,
+    "entropy_loss": -12.77044677734375,
+    "episodes": 1,
+    "epoch": 1,
+    "explained_variance": -1.0371005535125732,
+    "learning_rate": 0.0003,
+    "losses": 1,
+    "mean_episode_length_seconds": 5.0,
+    "mean_reward": -0.5,
+    "optimizer_metrics": {
+      "train/approx_kl": 0.0,
+      "train/clip_fraction": 0.0,
+      "train/clip_range": 0.2,
+      "train/entropy_loss": -12.77044677734375,
+      "train/explained_variance": -1.0371005535125732,
+      "train/learning_rate": 0.0003,
+      "train/loss": -0.0068543702363967896,
+      "train/n_updates": 1.0,
+      "train/policy_gradient_loss": 4.842877388000488e-08,
+      "train/std": 0.9998334050178528,
+      "train/value_loss": 0.24170011281967163
+    },
+    "runtime_seconds": 0.10304084001109004,
+    "sequence_duration_seconds": 10.0,
+    "sequence_length_steps": 20,
+    "training_steps": 16,
+    "win_rate": 0.0,
+    "wins": 0
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "seed": 42,
+  "simulated_seconds": 18.0,
+  "phase": "SET TO ATTACKER",
+  "score": {
+    "A": 0,
+    "B": 0
+  },
+  "completed_attacks": 2,
+  "successful_receives": 2,
+  "event_count": 14,
+  "players": {
+    "A1": {
+      "team": "A",
+      "default_position": [
+        2.0,
+        3.0
+      ],
+      "final_position": [
+        2.0,
+        7.85
+      ],
+      "target_position": [
+        2.0,
+        7.85
+      ]
+    },
+    "A2": {
+      "team": "A",
+      "default_position": [
+        4.5,
+        7.2
+      ],
+      "final_position": [
+        4.5,
+        8.15
+      ],
+      "target_position": [
+        4.5,
+        8.15
+      ]
+    },
+    "A3": {
+      "team": "A",
+      "default_position": [
+        7.0,
+        3.0
+      ],
+      "final_position": [
+        6.5,
+        0.5
+      ],
+      "target_position": [
+        6.5,
+        0.5
+      ]
+    },
+    "B1": {
+      "team": "B",
+      "default_position": [
+        7.0,
+        15.0
+      ],
+      "final_position": [
+        7.0,
+        15.0
+      ],
+      "target_position": [
+        7.0,
+        15.0
+      ]
+    },
+    "B2": {
+      "team": "B",
+      "default_position": [
+        4.5,
+        10.8
+      ],
+      "final_position": [
+        4.5,
+        10.8
+      ],
+      "target_position": [
+        4.5,
+        10.8
+      ]
+    },
+    "B3": {
+      "team": "B",
+      "default_position": [
+        2.0,
+        15.0
+      ],
+      "final_position": [
+        2.0,
+        15.0
+      ],
+      "target_position": [
+        2.0,
+        15.0
+      ]
+    }
+  }
+}

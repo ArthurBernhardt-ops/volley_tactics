@@ -1,0 +1,5 @@
+{
+  "independent_models": true,
+  "ppo_a_seed": 101,
+  "ppo_b_seed": 202
+}

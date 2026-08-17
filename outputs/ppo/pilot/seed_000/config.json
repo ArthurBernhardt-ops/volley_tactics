@@ -1,0 +1,30 @@
+{
+  "alternating_block_steps": 4096,
+  "batch_size": 256,
+  "checkpoint_every_rounds": 1,
+  "clip_range": 0.2,
+  "decision_interval_seconds": 0.5,
+  "deterministic_evaluation": true,
+  "device": "cpu",
+  "ent_coef": 0.01,
+  "evaluation_rallies": 32,
+  "gae_lambda": 0.95,
+  "gamma": 0.99,
+  "learning_rate": 0.0003,
+  "max_grad_norm": 0.5,
+  "n_envs": 4,
+  "n_epochs": 4,
+  "n_steps": 128,
+  "network_arch": [
+    128,
+    128
+  ],
+  "output_root": "outputs/ppo/pilot",
+  "paired_rounds": 2,
+  "rollout_size": 512,
+  "scripted_evaluation_rallies": 16,
+  "seed": 0,
+  "timesteps_per_policy": 8192,
+  "total_timesteps": 16384,
+  "vf_coef": 0.5
+}

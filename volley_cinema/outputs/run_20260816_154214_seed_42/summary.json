@@ -1,0 +1,105 @@
+{
+  "seed": 42,
+  "simulated_seconds": 129.15,
+  "phase": "ATTACK / ALL DEFENDERS PREPARE",
+  "score": {
+    "A": 1,
+    "B": 2
+  },
+  "completed_attacks": 21,
+  "started_rallies": 4,
+  "successful_receives": 21,
+  "event_count": 376,
+  "players": {
+    "A1": {
+      "team": "A",
+      "default_position": [
+        2.0,
+        3.0
+      ],
+      "final_position": [
+        1.660257852008237,
+        0.7477337982640362
+      ],
+      "target_position": [
+        2.0,
+        3.0
+      ]
+    },
+    "A2": {
+      "team": "A",
+      "default_position": [
+        4.5,
+        7.2
+      ],
+      "final_position": [
+        4.5,
+        7.85
+      ],
+      "target_position": [
+        4.5,
+        7.85
+      ]
+    },
+    "A3": {
+      "team": "A",
+      "default_position": [
+        7.0,
+        3.0
+      ],
+      "final_position": [
+        7.0,
+        8.15
+      ],
+      "target_position": [
+        7.0,
+        8.15
+      ]
+    },
+    "B1": {
+      "team": "B",
+      "default_position": [
+        7.0,
+        15.0
+      ],
+      "final_position": [
+        6.9835485187495605,
+        15.030892535743547
+      ],
+      "target_position": [
+        5.6247626638883945,
+        17.58241600953448
+      ]
+    },
+    "B2": {
+      "team": "B",
+      "default_position": [
+        4.5,
+        10.8
+      ],
+      "final_position": [
+        4.5,
+        10.8
+      ],
+      "target_position": [
+        4.5,
+        10.8
+      ]
+    },
+    "B3": {
+      "team": "B",
+      "default_position": [
+        2.0,
+        15.0
+      ],
+      "final_position": [
+        2.0,
+        12.78999999999995
+      ],
+      "target_position": [
+        2.0,
+        15.0
+      ]
+    }
+  }
+}

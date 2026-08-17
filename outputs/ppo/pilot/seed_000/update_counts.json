@@ -1,0 +1,11 @@
+{
+  "balanced": true,
+  "blocks": {
+    "ppo_a": 2,
+    "ppo_b": 2
+  },
+  "timesteps": {
+    "ppo_a": 8192,
+    "ppo_b": 8192
+  }
+}

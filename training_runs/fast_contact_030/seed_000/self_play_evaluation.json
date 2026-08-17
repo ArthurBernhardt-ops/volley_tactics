@@ -1,0 +1,409 @@
+[
+  {
+    "epoch": 10,
+    "opponents": {
+      "snapshot_epoch_0000": {
+        "draws": 0,
+        "losses": 0,
+        "mean_rally_seconds": 5.59375,
+        "points_conceded": 0,
+        "points_scored": 16,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 1.0,
+        "wins": 16
+      },
+      "snapshot_epoch_0020": {
+        "draws": 0,
+        "losses": 0,
+        "mean_rally_seconds": 5.15625,
+        "points_conceded": 0,
+        "points_scored": 16,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 10,
+          "ball_landed_in": 6
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 1.0,
+        "wins": 16
+      },
+      "snapshot_epoch_0040": {
+        "draws": 0,
+        "losses": 2,
+        "mean_rally_seconds": 4.90625,
+        "points_conceded": 2,
+        "points_scored": 14,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.5,
+            "wins": 2
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 7,
+          "ball_landed_in": 9
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 0.875,
+        "wins": 14
+      },
+      "snapshot_epoch_0060": {
+        "draws": 0,
+        "losses": 6,
+        "mean_rally_seconds": 5.40625,
+        "points_conceded": 6,
+        "points_scored": 10,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.25,
+            "wins": 1
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.25,
+            "wins": 1
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 11,
+        "successful_contacts": 11,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 1,
+          "ball_landed_in": 15
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 0.625,
+        "wins": 10
+      },
+      "snapshot_epoch_0100": {
+        "draws": 0,
+        "losses": 2,
+        "mean_rally_seconds": 5.03125,
+        "points_conceded": 2,
+        "points_scored": 14,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.75,
+            "wins": 3
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 0.75,
+            "wins": 3
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 6,
+          "ball_landed_in": 10
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 0.875,
+        "wins": 14
+      }
+    }
+  },
+  {
+    "epoch": 20,
+    "opponents": {
+      "snapshot_epoch_0000": {
+        "draws": 0,
+        "losses": 0,
+        "mean_rally_seconds": 5.59375,
+        "points_conceded": 0,
+        "points_scored": 16,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 1.0,
+        "wins": 16
+      },
+      "snapshot_epoch_0020": {
+        "draws": 3,
+        "losses": 7,
+        "mean_rally_seconds": 27.09375,
+        "points_conceded": 7,
+        "points_scored": 6,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 0.75,
+            "wins": 3
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.0,
+            "wins": 0
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 0.75,
+            "wins": 3
+          }
+        },
+        "successful_attacks": 123,
+        "successful_contacts": 123,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "ball_landed_in": 13,
+          "max_rally_steps": 3
+        },
+        "timeout_rate": 0.1875,
+        "win_rate": 0.375,
+        "wins": 6
+      },
+      "snapshot_epoch_0040": {
+        "draws": 0,
+        "losses": 4,
+        "mean_rally_seconds": 5.78125,
+        "points_conceded": 4,
+        "points_scored": 12,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.5,
+            "wins": 2
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.5,
+            "wins": 2
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 14,
+        "successful_contacts": 14,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 5,
+          "ball_landed_in": 11
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 0.75,
+        "wins": 12
+      },
+      "snapshot_epoch_0060": {
+        "draws": 0,
+        "losses": 5,
+        "mean_rally_seconds": 5.65625,
+        "points_conceded": 5,
+        "points_scored": 11,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.5,
+            "wins": 2
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 0.25,
+            "wins": 1
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 11,
+        "successful_contacts": 11,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 0.6875,
+        "wins": 11
+      },
+      "snapshot_epoch_0100": {
+        "draws": 0,
+        "losses": 0,
+        "mean_rally_seconds": 5.09375,
+        "points_conceded": 0,
+        "points_scored": 16,
+        "rallies": 16,
+        "side_receive_splits": {
+          "side_A|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_A|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_0": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          },
+          "side_B|initially_receiving_1": {
+            "games": 4,
+            "win_rate": 1.0,
+            "wins": 4
+          }
+        },
+        "successful_attacks": 8,
+        "successful_contacts": 8,
+        "successful_passes": 0,
+        "termination_reasons": {
+          "attack_failed_to_cross_net": 8,
+          "ball_landed_in": 8
+        },
+        "timeout_rate": 0.0,
+        "win_rate": 1.0,
+        "wins": 16
+      }
+    }
+  }
+]

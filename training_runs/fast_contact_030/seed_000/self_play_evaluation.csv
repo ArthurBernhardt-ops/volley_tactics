@@ -1,0 +1,11 @@
+epoch,opponent_id,rallies,wins,losses,draws,win_rate,timeout_rate,points_scored,points_conceded,mean_rally_seconds,successful_contacts,successful_passes,successful_attacks
+10,snapshot_epoch_0000,16,16,0,0,1.0,0.0,16,0,5.59375,8,0,8
+10,snapshot_epoch_0020,16,16,0,0,1.0,0.0,16,0,5.15625,8,0,8
+10,snapshot_epoch_0040,16,14,2,0,0.875,0.0,14,2,4.90625,8,0,8
+10,snapshot_epoch_0060,16,10,6,0,0.625,0.0,10,6,5.40625,11,0,11
+10,snapshot_epoch_0100,16,14,2,0,0.875,0.0,14,2,5.03125,8,0,8
+20,snapshot_epoch_0000,16,16,0,0,1.0,0.0,16,0,5.59375,8,0,8
+20,snapshot_epoch_0020,16,6,7,3,0.375,0.1875,6,7,27.09375,123,0,123
+20,snapshot_epoch_0040,16,12,4,0,0.75,0.0,12,4,5.78125,14,0,14
+20,snapshot_epoch_0060,16,11,5,0,0.6875,0.0,11,5,5.65625,11,0,11
+20,snapshot_epoch_0100,16,16,0,0,1.0,0.0,16,0,5.09375,8,0,8

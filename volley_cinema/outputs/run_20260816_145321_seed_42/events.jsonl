@@ -1,0 +1,80 @@
+{"attacker": "A3", "event": "roles_assigned", "impact": [0.5, 4.5], "phase": "INITIAL DELAY", "receiver": "A1", "setter": "A2", "team": "A"}
+{"event": "state", "phase": "START BALL / RECEIVE PREPARATION", "state": "START BALL / RECEIVE PREPARATION"}
+{"duration": 1.5, "event": "start_ball_launched", "fallback": 0, "phase": "START BALL / RECEIVE PREPARATION", "receiving_team": "A", "source": [4.5, 12.0], "target": [0.5, 4.5], "target_cell": [0, 4]}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.07132034355963948, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "A1", "success": true, "team": "A"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "RECEIVE", "player": "A1"}
+{"event": "setter_preparation_started", "phase": "RECEIVE", "setter": "A2", "team": "A", "trigger": "receiver_contact"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "home_return_started", "phase": "PASS TO SETTER", "player": "A1"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "PASS TO SETTER", "player": "A2"}
+{"attacker": "A3", "event": "attacker_preparation_started", "phase": "PASS TO SETTER", "team": "A", "trigger": "setter_contact"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"event": "home_return_started", "phase": "SET TO ATTACKER", "player": "A2"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "SET TO ATTACKER", "player": "A3"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [6.5, 17.5], "phase": "SET TO ATTACKER", "receiver": "B1", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A3", "duration": 1.5, "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 17.5], "target_cell": [6, 8], "team": "A"}
+{"event": "home_return_started", "phase": "ATTACK / ALL DEFENDERS PREPARE", "player": "A3"}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 1.2595212333714145, "event": "receive", "fail_probability": 1.0, "phase": "RECEIVE", "player": "B1", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 1, "B": 0}, "winner": "A"}
+{"event": "state", "phase": "RESET TO DEFAULT", "state": "RESET TO DEFAULT"}
+{"attacker": "B1", "event": "roles_assigned", "impact": [0.5, 13.5], "phase": "RESET TO DEFAULT", "receiver": "B3", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "START BALL / RECEIVE PREPARATION", "state": "START BALL / RECEIVE PREPARATION"}
+{"duration": 1.5, "event": "start_ball_launched", "fallback": 0, "phase": "START BALL / RECEIVE PREPARATION", "receiving_team": "B", "source": [4.5, 6.0], "target": [0.5, 13.5], "target_cell": [0, 4]}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0713203435596503, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "B3", "success": true, "team": "B"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "RECEIVE", "player": "B3"}
+{"event": "setter_preparation_started", "phase": "RECEIVE", "setter": "B2", "team": "B", "trigger": "receiver_contact"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "home_return_started", "phase": "PASS TO SETTER", "player": "B3"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "PASS TO SETTER", "player": "B2"}
+{"attacker": "B1", "event": "attacker_preparation_started", "phase": "PASS TO SETTER", "team": "B", "trigger": "setter_contact"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"event": "home_return_started", "phase": "SET TO ATTACKER", "player": "B2"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "SET TO ATTACKER", "player": "B1"}
+{"attacker": "A3", "event": "roles_assigned", "impact": [6.5, 7.5], "phase": "SET TO ATTACKER", "receiver": "A2", "setter": "A1", "team": "A"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "B1", "duration": 1.5, "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 7.5], "target_cell": [6, 1], "team": "B"}
+{"event": "home_return_started", "phase": "ATTACK / ALL DEFENDERS PREPARE", "player": "B1"}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "A2", "success": true, "team": "A"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "RECEIVE", "player": "A2"}
+{"event": "setter_preparation_started", "phase": "RECEIVE", "setter": "A1", "team": "A", "trigger": "receiver_contact"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "home_return_started", "phase": "PASS TO SETTER", "player": "A2"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "PASS TO SETTER", "player": "A1"}
+{"attacker": "A3", "event": "attacker_preparation_started", "phase": "PASS TO SETTER", "team": "A", "trigger": "setter_contact"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"event": "home_return_started", "phase": "SET TO ATTACKER", "player": "A1"}
+{"delay": 1.0, "event": "home_return_scheduled", "phase": "SET TO ATTACKER", "player": "A3"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [6.5, 12.5], "phase": "SET TO ATTACKER", "receiver": "B1", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A3", "duration": 1.5, "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 12.5], "target_cell": [6, 3], "team": "A"}
+{"event": "home_return_started", "phase": "ATTACK / ALL DEFENDERS PREPARE", "player": "A3"}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.4995097567964011, "event": "receive", "fail_probability": 0.9988356723914525, "phase": "RECEIVE", "player": "B1", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 2, "B": 0}, "winner": "A"}
+{"event": "state", "phase": "RESET TO DEFAULT", "state": "RESET TO DEFAULT"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [7.5, 11.5], "phase": "RESET TO DEFAULT", "receiver": "B1", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "START BALL / RECEIVE PREPARATION", "state": "START BALL / RECEIVE PREPARATION"}
+{"duration": 1.5, "event": "start_ball_launched", "fallback": 0, "phase": "START BALL / RECEIVE PREPARATION", "receiving_team": "B", "source": [4.5, 6.0], "target": [7.5, 11.5], "target_cell": [7, 2]}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.9656892147310434, "event": "receive", "fail_probability": 1.0, "phase": "RECEIVE", "player": "B1", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 3, "B": 0}, "winner": "A"}
+{"event": "state", "phase": "RESET TO DEFAULT", "state": "RESET TO DEFAULT"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [7.5, 15.5], "phase": "RESET TO DEFAULT", "receiver": "B1", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "START BALL / RECEIVE PREPARATION", "state": "START BALL / RECEIVE PREPARATION"}
+{"duration": 1.5, "event": "start_ball_launched", "fallback": 0, "phase": "START BALL / RECEIVE PREPARATION", "receiving_team": "B", "source": [4.5, 6.0], "target": [7.5, 15.5], "target_cell": [7, 6]}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 1.2894817384647634, "event": "receive", "fail_probability": 1.0, "phase": "RECEIVE", "player": "B1", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 4, "B": 0}, "winner": "A"}
+{"event": "state", "phase": "RESET TO DEFAULT", "state": "RESET TO DEFAULT"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [4.5, 12.5], "phase": "RESET TO DEFAULT", "receiver": "B2", "setter": "B1", "team": "B"}
+{"event": "state", "phase": "START BALL / RECEIVE PREPARATION", "state": "START BALL / RECEIVE PREPARATION"}
+{"duration": 1.5, "event": "start_ball_launched", "fallback": 0, "phase": "START BALL / RECEIVE PREPARATION", "receiving_team": "B", "source": [4.5, 6.0], "target": [4.5, 12.5], "target_cell": [4, 3]}

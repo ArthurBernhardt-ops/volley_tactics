@@ -1,0 +1,990 @@
+VOLLEYBALL 3v3 PPO PROJECT — CODEX IMPLEMENTATION PROMPTS
+=========================================================
+
+Context
+-------
+Prompt 1 created the conda/Python environment and installed pika-zoo as a reference.
+Prompt 2 implemented continuous 2D player movement, player-local coordinates,
+direction-dependent movement speed, directional passing/attacking reach, central
+parameters, tests, and geometry visualizations.
+
+Goal
+----
+Build a fast, interpretable 3v3 tactical simulator and train a paired set of PPO team
+policies to test whether useful volleyball tactics emerge. Do not build detailed biomechanics.
+
+DEVELOPMENT CHAIN
+-----------------
+P3  Deterministic rally simulator
+    Ball flight, contact resolution, and legal 3-contact rules.
+    GATE: 10,000 scripted/random rallies with no invalid states.
+
+P4  Tactical baselines + renderer + logging
+    Random, ball-chaser, and hand-coded 3v3 tactical teams.
+    GATE: tactical baseline behaves sensibly and beats weak baselines.
+
+P5  PPO-ready team-level Gymnasium wrapper
+    Two centralized PPO agents, one per three-player team, use the same canonical
+    team-local interface. Add sequential formation selection and 0.5-second decisions.
+    GATE: both team perspectives pass validation and paired rollouts are stable.
+
+P6  Paired PPO-vs-PPO curriculum training
+    PPO-A and PPO-B always play each other; alternate which policy is updated.
+    GATE: both policies improve without scripted opponents or one-sided collapse.
+
+P7  Robust paired self-play and checkpoint selection
+    Continue the same PPO-A/PPO-B matchup with balanced alternating updates.
+    Older checkpoints are evaluation references only, never training opponents.
+    GATE: both policies remain competitive across sides, serves, seeds, and checkpoints.
+
+P8  Tactical evaluation
+    Evaluate spacing, court coverage, contact roles, attack targets, and phase transitions.
+    GATE: reproducible statistics and figures with confidence intervals.
+
+P9  Player-type experiment
+    Add tall/slow, balanced, and small/fast capability profiles and retrain.
+    GATE: role changes are robust and follow capabilities rather than player IDs.
+
+P10 Workshop demo/export
+    Deterministic interactive playback and presentation-ready figures.
+    GATE: one command launches demo; one command regenerates figures.
+
+
+======================================================================
+PROMPT 3 — DETERMINISTIC BALL, CONTACT, AND RALLY SIMULATOR
+======================================================================
+
+Continue the existing volleyball_rl project. Prompts 1 and 2 are complete.
+
+The directional movement and pass/attack reach mechanics from Prompt 2 are the source of
+truth. Do not duplicate or bypass them.
+
+Implement the deterministic simplified volleyball rally simulator.
+DO NOT implement reinforcement learning yet.
+
+1. Inspect the existing project first.
+   - inspect params.py, geometry.py, player.py, ball_actions.py, environment.py, rendering.py;
+   - inspect all tests;
+   - inspect external/pika-zoo only for reusable concepts;
+   - preserve all working Prompt-2 tests.
+
+2. Use fixed-step simulation.
+   Add configurable:
+       SIM_DT
+       MAX_RALLY_SECONDS
+       MAX_RALLY_STEPS
+   Default MAX_RALLY_SECONDS to 120.0 and derive MAX_RALLY_STEPS from SIM_DT.
+   A rally/run ends immediately when either team scores, or truncates at 120 seconds.
+   Use a seeded NumPy RNG owned by the environment.
+   Same seed + initial state + actions must reproduce the same rally.
+
+3. Implement a Ball state with at least:
+       position (2D)
+       velocity (2D)
+       airborne
+       owning_team
+       last_touch_team
+       last_touch_player
+       requested_target
+       realized_target
+       action_type
+       flight_time_remaining
+   Keep this tactical and 2D. No aerodynamics/spin/jump biomechanics.
+
+4. Support semantic ball actions:
+       SERVE
+       CONTROLLED_PASS
+       ATTACK
+   A set is a CONTROLLED_PASS on contact 2.
+   Contact 1 is normally reception/pass, contact 2 normally set/pass, contact 3 attack/return.
+   Every target MUST use the Prompt-2 directional reach validation/clipping.
+
+5. Add configurable ball speeds/flight rules:
+       SERVE_BALL_SPEED
+       PASS_BALL_SPEED
+       ATTACK_BALL_SPEED
+   No hard-coded values in environment logic.
+
+6. Add optional target noise:
+       ENABLE_TARGET_NOISE
+       SERVE_TARGET_STD
+       PASS_TARGET_STD
+       ATTACK_TARGET_STD
+   Use the environment RNG. Requested and realized targets must both be logged.
+
+7. Contact/reception model:
+   - players move continuously during ball flight;
+   - use configurable PLAYER_CONTACT_RADIUS and optional PLAYER_REACTION_MARGIN;
+   - at contact time, eligible players must actually be within reach;
+   - if multiple can contact, choose smallest distance then stable player index;
+   - log candidate players.
+
+8. Court/net rules:
+   - use court geometry from params.py;
+   - players stay on their legal side;
+   - implement net crossing, in/out, and landing;
+   - do not add unnecessary net-touch/body-fault rules.
+
+9. Explicit rally state machine:
+       serving_team
+       team_in_possession
+       contacts_used
+       last_touch_player
+       rally_active
+       rally_winner
+       termination_reason
+   Rules:
+   - max 3 contacts before crossing net;
+   - contact counter resets when ball crosses to opponent;
+   - illegal fourth contact loses rally;
+   - ball landing in without reception loses rally;
+   - serve/attack out loses rally;
+   - legal unreturned ball wins rally.
+   Add:
+       ALLOW_CONSECUTIVE_PLAYER_CONTACTS = False
+   If False, same player cannot make consecutive team contacts.
+
+10. Reproducible reset:
+    - default 3v3 starting formations from params.py;
+    - configurable RESET_POSITION_JITTER;
+    - jitter disableable for tests;
+    - do not encode advanced tactics in reset positions.
+    - sample the serving team uniformly with the environment RNG unless explicitly
+      overridden for a deterministic test;
+    - support a setup hook so a team policy can provide all three initial positions;
+    - the serving team supplies its formation first, then the receiving team;
+    - require one serving-team player to be on its own backline and designate that
+      player as server;
+    - the server's lateral backline location is chosen by the serving team formation,
+      while the environment enforces the exact legal backline coordinate;
+    - start the rally with exactly one serve from that designated player.
+
+11. Structured event log:
+       rally_start
+       serve
+       contact
+       requested_ball_target
+       realized_ball_target
+       ball_crossed_net
+       ball_landed
+       fault
+       rally_end
+    Contact event must include:
+       time, team, player, contact number, action type, player position,
+       requested target, realized target, directional angle,
+       allowed reach, actual distance.
+
+12. Tests:
+    - deterministic replay;
+    - legal 1/2/3-contact sequences;
+    - fourth-contact fault;
+    - consecutive-contact rule;
+    - in/out;
+    - serve crossing;
+    - contact reset after crossing;
+    - pass/attack reach respected;
+    - movement during flight;
+    - Team A/B symmetry.
+    Include at least one complete scripted rally.
+
+13. Create scripts/stress_test_rallies.py.
+    Run >=10,000 short headless rallies and report:
+       completed rallies
+       termination counts
+       NaN count
+       invalid-state count
+       mean steps/rally
+       runtime
+       rallies/second
+    Simulator must never hang.
+
+14. Actually run pytest and stress test.
+    Report files modified, state-machine assumptions, new params, test result,
+    throughput, and limitations.
+
+STOP HERE. Do not implement PPO.
+
+
+======================================================================
+PROMPT 4 — TACTICAL BASELINES, RENDERER, AND DATA LOGGING
+======================================================================
+
+Continue from Prompt 3. The simulator is working and stress-tested.
+Build interpretable non-RL opponents and diagnostics.
+DO NOT implement PPO yet.
+
+1. Create a team-policy interface under:
+       volleyball_rl/policies/
+           base.py
+           random_policy.py
+           ball_chaser.py
+           tactical_policy.py
+   A team policy receives a team-local observation and returns intended actions for all
+   three players. Policies may not mutate environment state.
+   Also add a formation-selection method used during reset. The serving policy selects
+   first and designates one player for the enforced backline serve; the receiving policy
+   then selects its three legal starting positions after seeing the serving formation.
+
+2. Canonical team-local coordinates are mandatory.
+   Each team should see:
+       own baseline = negative forward
+       net/opponent = positive forward
+   Team A and Team B should therefore receive mirrored-equivalent states.
+   Test transforms for positions, velocities, targets, and player ordering.
+
+3. RandomPolicy:
+   - random legal continuous movements;
+   - random legal ball target;
+   - reproducible seed;
+   - uses normal reach/clipping logic.
+
+4. BallChaserPolicy:
+   - all three aggressively move toward predicted ball contact point;
+   - simplistic legal return;
+   - little structured second-contact support;
+   - little spacing.
+   Make aggressiveness configurable.
+
+5. Tactical3v3Policy:
+   A. Reception:
+      spread to cover reception zones;
+      choose nearest/safest receiver;
+      second player moves into setting support;
+      third prepares attacking lane.
+   B. After contact 1:
+      non-receiver becomes preferred second-contact player;
+      third creates attacking width/depth;
+      receiver recovers to useful coverage.
+   C. Contact 2:
+      controlled target to attacker, otherwise safe alternative.
+   D. Contact 3:
+      cross net and target low-coverage/open opponent space using simple candidate zones.
+   E. Defense:
+      after sending ball over, spread;
+      avoid clustering;
+      use a simple front/central + complementary coverage concept.
+   All tactical target coordinates/weights must be configurable and must obey physics.
+
+6. Implement one shared predicted-ball-contact/landing helper used by policies, renderer,
+   and later PPO observations.
+
+7. Create match runner:
+       scripts/run_match.py
+   Options:
+       --team-a random|chaser|tactical
+       --team-b random|chaser|tactical
+       --rallies N
+       --seed
+       --render none|human
+       --log PATH
+   Randomize the serving team per rally with the seeded environment RNG. Each team policy
+   must provide its starting formation through the same legal setup protocol used later
+   by PPO.
+   Report win rate, rally length, termination reasons, successful contacts, and
+   1/2/3-contact usage.
+
+8. Structured trajectory logging:
+   per step:
+       rally id, time, ball state, possession, contact number,
+       six player positions/velocities, movement actions,
+       requested/realized ball target.
+   per rally:
+       winner, termination reason, contact counts, duration.
+   Logging must be optional for speed.
+
+9. Pygame top-down renderer:
+   - full court/net;
+   - A1-A3, B1-B3;
+   - ball and trajectory;
+   - intended target;
+   - predicted landing point;
+   - current possession/contact number.
+   Toggles:
+       M movement envelopes
+       P pass envelopes
+       A attack envelopes
+       T tactical targets
+       V velocity vectors
+       SPACE pause
+       RIGHT single-step
+       R reset
+   Rendering must be decoupled from physics and headless-safe.
+
+10. Baseline evaluation:
+    at least 2,000 rallies per matchup:
+       tactical vs random
+       tactical vs chaser
+       chaser vs random
+       tactical vs tactical
+    Also side-swap.
+    Report confidence intervals for win rates.
+    Do not alter simulator merely to force tactical wins.
+
+11. Validation gate:
+    - no policy bypasses rules;
+    - tactical behavior is visibly recognizable;
+    - side-swapped outcomes are approximately symmetric;
+    - tactical beats random unless simulator assumptions genuinely prevent it.
+
+Actually run tests and baseline evaluation.
+
+STOP HERE. Do not implement PPO.
+
+
+======================================================================
+PROMPT 5 — PPO-READY TEAM-LEVEL GYMNASIUM INTERFACE
+======================================================================
+
+Continue from Prompt 4.
+
+We will use Stable-Baselines3 PPO.
+
+ARCHITECTURE DECISION:
+Two centralized PPO agents play every training rally against each other.
+Each PPO controls one complete cooperating three-player team. Do NOT create six
+independent player policies.
+
+Why:
+- our question is team tactics, not decentralized communication;
+- each centralized team policy can still learn different roles for its three players;
+- canonical team-local coordinates let PPO-A and PPO-B swap physical court sides;
+- Stable-Baselines3 can train the pair by alternating learning blocks while the other
+  PPO is frozen only for that block.
+
+1. Add compatible stable-baselines3 and gymnasium dependencies.
+   Do not add Ray/RLlib/MARLlib.
+
+2. Create:
+       volleyball_rl/gym_env.py
+       Volleyball3v3TeamEnv(gymnasium.Env)
+       volleyball_rl/paired_match.py
+   Volleyball3v3TeamEnv exposes one team perspective for SB3 while PairedTeamMatch
+   collects actions from both team policies. The opponent slot must accept another PPO
+   team-policy adapter. Scripted policies remain evaluation/debug tools only and must
+   not be used as PPO curriculum opponents.
+   Implement reset/step/render/close and current Gymnasium terminated/truncated semantics.
+
+   One episode/run is exactly one rally:
+   - terminate immediately when either team scores;
+   - truncate with no scorer when simulated rally time reaches 120 seconds;
+   - never continue into a second serve inside the same Gymnasium episode.
+
+3. Canonical normalized observation.
+   Include:
+   OWN TEAM:
+       3 player positions
+       3 velocities
+       physical capability values
+   OPPONENT:
+       3 positions
+       3 velocities
+   BALL:
+       position
+       velocity
+       predicted contact/landing point
+   RALLY:
+       possession
+       contact number
+       phase
+       setup phase: serving formation | receiving formation | rally
+       serving-team flag
+       designated server encoding
+       last-touch player encoding
+       crossing direction
+   Normalize bounded features to roughly [-1,1] or [0,1].
+   Do not expose future randomness or hand-coded tactical decisions.
+   Document every observation index.
+
+4. Continuous PPO action Box in [-1,1].
+   Use one fixed 9-value Box, interpreted by the current phase.
+
+   During RALLY:
+       A1 move_lateral, move_forward
+       A2 move_lateral, move_forward
+       A3 move_lateral, move_forward
+       ball_target_lateral
+       ball_target_forward
+       ball_power_or_aggression
+
+   During FORMATION SETUP:
+       values 0-5 = three normalized team-local starting positions;
+       values 6-8 = server-selection priorities for the serving PPO;
+       receiving PPO values 6-8 are ignored.
+
+   Total initial action size = 9.
+   The serving PPO acts first. Select the server by stable argmax over its three
+   priorities, clamp all positions to the legal half court, and force the selected
+   server onto the exact own backline while preserving its selected lateral coordinate.
+   Then show the locked serving formation to the receiving PPO and let it place its
+   three players legally. Start exactly one serve by the designated backline player.
+
+   Movement uses Prompt-2 envelope.
+   Ball target is interpreted in team-local coordinates.
+   Target components are ignored when the team is not contacting the ball.
+   Contact phase determines controlled-pass vs attack physics.
+   Keep all PPO actions continuous.
+
+   Add configurable PPO_DECISION_INTERVAL_SECONDS = 0.5. One PPO action is held for
+   exactly 0.5 simulated seconds (an integer number of SIM_DT physics substeps), unless
+   a score or the 120-second time limit ends the episode earlier. Validate that the
+   interval is divisible by SIM_DT.
+
+5. No tactical leakage.
+   PPO must NOT receive:
+       optimal formation
+       setter target
+       role labels
+       tactical policy action
+       uncovered-zone score
+   Predicted landing point is allowed as physical state.
+
+6. Reward:
+       +1.00 to the team that scores/wins the rally
+       +0.02 to a team for each successful legal ball contact
+       -0.50 to the team that is scored on/loses the rally
+        0.00 for a 120-second timeout with no score
+   Do NOT reward spacing, triangle formation, setting, three contacts, or attacking open space.
+   Do not add any other shaping reward. In particular, do not reward legal net returns,
+   formation quality, movement, or elapsed survival time. Log scoring reward, contact
+   reward, and conceded-point penalty separately. The contact bonus is awarded once per
+   actual logged legal contact, never for an attempted action.
+
+7. Paired-agent interface:
+   - PPO-A and PPO-B use identical observation/action schemas but separate weights;
+   - every training episode must be PPO-A versus PPO-B;
+   - support frozen adapters only so one model can remain fixed during the other model's
+     SB3 update block;
+   - RandomPolicy, BallChaserPolicy, and Tactical3v3Policy are permitted only for tests,
+     diagnostics, and evaluation, never for the training curriculum.
+
+8. At every reset, sample the serving team uniformly using the seeded environment RNG.
+   Randomize which PPO occupies physical Team A/Team B while keeping canonical
+   observations. Formation selection order follows serving status, not PPO name.
+
+9. Run:
+       stable_baselines3.common.env_checker.check_env
+   Validate each PPO perspective separately. Test action/observation bounds, formation
+   setup order and constraints, server backline placement, 0.5-second action holding,
+   random seeded serve selection, reward components, finite values, deterministic reset,
+   120-second truncation, score termination, and terminal reset.
+
+10. Create vector-env factory with configurable PPO_N_ENVS.
+    Use DummyVecEnv or SubprocVecEnv appropriately.
+    Do not share RNG/state across workers.
+
+11. Run >=100,000 paired random team-level decisions, with two random team agents
+    always playing each other.
+    Verify no NaN, bounds errors, hangs, or broken resets.
+
+12. Report observation dimension/map, phase-dependent action map, reward components,
+    setup protocol, check_env result, vectorized throughput, and tests.
+
+STOP HERE. Do not train PPO.
+
+
+======================================================================
+PROMPT 6 — PAIRED PPO-VS-PPO CURRICULUM TRAINING
+======================================================================
+
+Continue from Prompt 5.
+Implement the first paired Stable-Baselines3 PPO-vs-PPO training pipeline.
+PPO-A and PPO-B must always play against each other during training. Do not train either
+policy against RandomPolicy, BallChaserPolicy, Tactical3v3Policy, or an older checkpoint.
+
+1. Create:
+       volleyball_rl/training/config.py
+       volleyball_rl/training/callbacks.py
+       volleyball_rl/training/paired_curriculum.py
+       volleyball_rl/training/ppo_team_adapter.py
+       scripts/train_paired_ppo.py
+       scripts/evaluate_checkpoint.py
+
+2. Use stable_baselines3.PPO with MlpPolicy.
+   Make configurable:
+       PPO_LEARNING_RATE
+       PPO_N_STEPS
+       PPO_BATCH_SIZE
+       PPO_N_EPOCHS
+       PPO_GAMMA
+       PPO_GAE_LAMBDA
+       PPO_CLIP_RANGE
+       PPO_ENT_COEF
+       PPO_VF_COEF
+       PPO_MAX_GRAD_NORM
+       PPO_N_ENVS
+       PPO_TOTAL_TIMESTEPS
+       PPO_SEED
+       PPO_ALTERNATING_BLOCK_STEPS
+       PPO_DECISION_INTERVAL_SECONDS = 0.5
+   Use a modest network such as [256,256], configurable.
+   No CNN/RNN/Transformer yet.
+
+3. Paired self-play curriculum:
+   - initialize two separate models, PPO-A and PPO-B, with separate seeds and weights;
+   - every rollout episode is PPO-A versus PPO-B;
+   - train PPO-A for one configurable block while PPO-B is frozen;
+   - then train PPO-B for an equal block while PPO-A is frozen;
+   - repeat balanced A/B update blocks for the whole run;
+   - swap physical Team A/Team B assignments and randomize the serving team per episode;
+   - the serving PPO chooses its formation first and designates its backline server;
+   - the receiving PPO chooses its formation second;
+   - save paired checkpoints only after both policies have received equal update budgets.
+
+   Older checkpoints and scripted policies may be used for evaluation only. They must
+   never replace PPO-A or PPO-B as a training opponent. SB3 does not support two models
+   updating in one rollout, so alternating frozen-opponent blocks are the required stable
+   implementation of "always play each other."
+
+4. Use exactly this simple reward for each team perspective:
+       +1.00 when that team scores/wins the rally
+       +0.02 for each successful legal contact by that team
+       -0.50 when that team is scored on/loses the rally
+        0.00 on a 120-second timeout with no score
+   Do not add or anneal any other shaping. Never reward formation, spacing, movement,
+   setting, three-contact usage, legal net returns, or survival time. Verify that the two
+   perspectives receive their own correctly signed terminal outcomes and contact bonuses.
+
+5. Logging/TensorBoard:
+       episode reward
+       PPO-A and PPO-B score/win rate
+       rally length
+       timeout rate
+       serving-team and physical-side splits
+       entropy
+       policy/value losses
+       explained variance
+       successful contact rate
+       scoring reward
+       contact reward
+       conceded-point penalty
+   Save paired best, periodic, and final models, normalization stats, config, paired update
+   counts, and git hash if available.
+
+6. Periodic fixed-seed evaluation:
+   - PPO-A versus PPO-B with side swaps and serve swaps;
+   - PPO-A and PPO-B separately against Random, BallChaser, and Tactical for measurement
+     only, never for training;
+   - current policies versus earlier paired checkpoints for exploit/regression detection.
+   Do not select the pair from training reward alone.
+
+7. Reproducibility:
+   run at least 3 serious seeds when pilot succeeds:
+       outputs/ppo/paired_homogeneous/seed_000/
+       seed_001/
+       seed_002/
+   Each directory must contain both PPO-A and PPO-B checkpoints.
+
+8. Success criterion:
+   Both policies learn to score, receive, and return the ball without one permanently
+   collapsing into an exploitable opponent. Paired outcomes should remain approximately
+   balanced under physical-side and serving-side swaps. Evaluation against scripted
+   baselines should improve across paired checkpoints and seeds.
+   If failing, diagnose simulator, reward accounting, alternating-update balance, or
+   exploration. Do not add tactical rewards or scripted training opponents.
+
+9. Generate:
+       training_curves.png
+       paired_score_rate.png
+       evaluation_win_rate_by_policy.png
+       summary.csv
+   Run practical pilot first, then multi-seed if feasible.
+   Report hyperparameters, equal per-policy timesteps, runtime, paired score rates,
+   timeout rate, side/serve splits, scripted evaluation only, and seed variation.
+
+STOP HERE. Do not add opponent-pool training.
+
+
+======================================================================
+PROMPT 7 — ROBUST PAIRED PPO SELF-PLAY AND CHECKPOINT SELECTION
+======================================================================
+
+Continue from Prompt 6.
+
+Continue improving the PPO-A/PPO-B pair without changing the rule that they always train
+against each other. Do not create a scripted or frozen-checkpoint opponent pool.
+
+1. Keep the alternating-update mechanism from Prompt 6:
+   - train PPO-A against the current frozen PPO-B for one block;
+   - train PPO-B against the resulting frozen PPO-A for an equal block;
+   - never train both simultaneously inside one rollout;
+   - never substitute a scripted policy or older checkpoint as the training opponent.
+
+2. Save paired rounds only after equal A/B update budgets. Store metadata for both models:
+       paired round
+       path
+       per-policy timesteps
+       seed
+       score/concede/contact reward components
+       side/serve splits
+
+3. Use configurable continuation rounds and equal block sizes. If one policy's score rate
+   collapses for several evaluations, pause progression and diagnose update imbalance or
+   environment exploits; do not repair it by feeding that policy an easier opponent.
+
+4. Older paired checkpoints are evaluation references only. Evaluate current PPO-A and
+   PPO-B against both members of selected earlier pairs, but do not sample those models in
+   training rollouts.
+
+5. Randomize physical side, serving team, and small start jitter while keeping canonical
+   observations.
+
+6. Every paired round evaluate against:
+       Random
+       BallChaser
+       Tactical
+       current PPO-A versus current PPO-B
+       selected earlier PPO-A/PPO-B checkpoints
+   Use fixed seeds, side swapping, serve swapping, sequential formation setup, and equal
+   rally counts. Create score-rate and timeout matrices.
+
+7. Select a final robust PAIR by aggregate performance:
+       balanced current-pair score rates
+       mean scripted-policy evaluation score rate
+       performance against earlier paired checkpoints
+       timeout rate
+       side asymmetry
+       serve asymmetry
+   Do not assume the newest pair is best and do not collapse the result to only one model.
+
+8. Detect exploits:
+       degenerate serve loop
+       degenerate formation/setup exploit
+       clipping exploit
+       timeout stalling
+       PPO-A/PPO-B co-adaptation that fails against earlier checkpoints
+       repetitive rule bug
+   If exploit comes from environment/rule bug, fix the bug rather than adding arbitrary reward.
+   Do not introduce a new reward term.
+
+9. Save paired checkpoints, paired manifest, score-rate/timeout matrix CSV and plot,
+   final_ppo_a.zip, final_ppo_b.zip, normalization stats, and configs.
+   Run at least a small 2-3 paired-round pilot if feasible.
+
+STOP HERE. Do not change player capabilities yet.
+
+
+======================================================================
+PROMPT 8 — TACTICAL EVALUATION: DID PPO REDISCOVER 3v3 TACTICS?
+======================================================================
+
+Continue from Prompt 7.
+Do not retrain unless a bug is found.
+
+Compare:
+    RandomPolicy
+    BallChaserPolicy
+    Tactical3v3Policy
+    final PPO-A
+    final PPO-B
+    final PPO-A versus PPO-B pair
+
+1. Fixed evaluation protocol:
+   fixed seed list, side swapping, serve swapping, equal rally counts,
+   several thousand rallies for final metrics where runtime allows.
+   Preserve the sequential formation protocol in every evaluation: serving policy first,
+   receiving policy second, with one enforced backline server.
+   Save exact config.
+
+2. Performance:
+       win rate + confidence interval
+       rally duration
+       successful-contact rate
+       legal-return rate
+       attack success
+       score/concede/contact reward components
+       timeout rate at 120 seconds
+       termination reasons
+
+3. Contact usage:
+   fraction of possessions returned after 1, 2, or 3 contacts.
+   PPO receives only +0.02 per successful legal contact, not a special reward for using
+   two or three contacts, setting, or completing a three-contact sequence. Contact-count
+   tactics remain evaluation-only.
+
+4. Role emergence:
+   per player:
+       first-contact %
+       second-contact %
+       third-contact %
+   Compute role entropy/specialization.
+   Because homogeneous players are exchangeable, also analyze after player-slot
+   permutation/relabeling by initial position. Distinguish positional roles from fixed-ID roles.
+
+5. Spacing:
+   pairwise d12,d13,d23 conditioned on phases:
+       serve receive
+       after contact 1
+       after contact 2
+       opponent return/defense
+   Report distributions, not one global mean.
+
+6. Court coverage:
+   use each player's movement envelope over configurable COVERAGE_HORIZON_SECONDS.
+   On a court grid, compute:
+       coverage_fraction
+       multi-player overlap_fraction
+   Focus especially on opponent-attack/return moments.
+
+7. Ball-chase/clustering:
+   measure how many teammates simultaneously move strongly toward the same predicted
+   contact point and spatial spread/covariance.
+
+8. Attack targets:
+   at each attack record opponent positions and requested/realized target.
+   Calculate target distance to nearest opponent and low-coverage score.
+   The score is evaluation-only; never feed it to PPO.
+
+9. Phase transitions:
+   quantify team shape through:
+       reception -> second-contact support -> attack -> defense
+   Create phase-conditioned mean-position plots.
+
+10. Heatmaps:
+    same court axes for Tactical and PPO:
+       reception
+       contact 2
+       attack
+       defense
+
+11. Representative trajectories:
+    select with predefined rules, not manual cherry-picking.
+    E.g. median-length PPO win/loss and tactical win.
+    Plot player paths, ball path, contacts, attack target.
+
+12. Statistics:
+    bootstrap 95% CIs or binomial intervals.
+    Report N and aggregate across training seeds.
+
+13. Create scorecard:
+    principle                     Tactical   PPO
+    avoids clustering
+    uses controlled second contact
+    uses 3-contact build-up
+    maintains defensive coverage
+    attacks low-coverage space
+    transitions between phases
+    Use measured values and documented thresholds, not forced checkmarks.
+
+14. Create:
+       scripts/evaluate_tactics.py
+       outputs/evaluation/homogeneous/
+   Save CSVs for summary, roles, contacts, spacing, coverage, attack metrics,
+   plus heatmaps, trajectories, figures, and evaluation_config.json.
+
+15. Actually run evaluation.
+    Conclude which human patterns PPO reproduces, misses, or replaces with a different
+    effective tactic. State simulator limitations.
+
+STOP HERE. Player types come only after homogeneous evaluation is solid.
+
+
+======================================================================
+PROMPT 9 — HETEROGENEOUS PLAYER TYPES AND SPECIALIZATION
+======================================================================
+
+Continue from Prompt 8.
+
+Test how learned tactics change when player capabilities differ.
+
+1. Define configurable physical capability profiles:
+       BALANCED
+       TALL_POWERFUL
+       SMALL_FAST
+   Do not encode preferred tactical roles.
+
+2. Moderate initial differences, all parameters editable.
+   Concept:
+   BALANCED:
+       all multipliers = 1.0
+   TALL_POWERFUL:
+       slower lateral/backward movement
+       modestly slower forward movement
+       larger attack reach/power/contact reach
+   SMALL_FAST:
+       faster forward/lateral/backward movement
+       lower attack reach/power
+       optional pass/control advantage only if explicitly parameterized.
+   No magic behavior tied to type name.
+
+3. PPO observation includes normalized own-player physical capability values.
+   No labels such as setter/attacker.
+
+4. Main conditions:
+   H0 balanced + balanced + balanced
+   H1 small_fast + balanced + tall_powerful
+   Optional:
+   H2 small_fast + balanced + balanced
+   H3 balanced + balanced + tall_powerful
+   Same PPO architecture, budget, paired PPO-A/PPO-B curriculum, and evaluation protocol.
+   Multiple seeds.
+
+5. Mandatory anti-confound:
+   randomly permute which player slot receives each capability at reset.
+   Policy must not learn A1=tall.
+   Evaluate by capability type and by slot.
+
+6. Train primary heterogeneous runs FROM SCRATCH using robust Prompt-6/7 pipeline.
+   Warm-start from homogeneous is secondary only.
+
+7. Specialization metrics by capability:
+       first/second/third contact fraction
+       attack/reception frequency
+       mean distance from net by phase
+       coverage contribution
+       attack success
+       movement distance per rally
+
+8. Counterfactual role-swap:
+   swap capability assignments at reset.
+   Test whether behavior follows capability rather than identity.
+
+9. Small sensitivity sweep over one interpretable parameter, 3-5 levels:
+   e.g. SMALL_FAST_LATERAL_SPEED_MULTIPLIER
+   or TALL_ATTACK_REACH_MULTIPLIER.
+   Measure reception role share, attack role share, and court position.
+   Avoid huge grid search.
+
+10. Save:
+       outputs/evaluation/player_types/
+       role_share_by_type.png
+       phase_position_by_type.png
+       heatmaps_by_type.png
+       capability_sensitivity.png
+       win_rate_comparison.png
+       player_type_metrics.csv
+       specialization_metrics.csv
+       sensitivity_results.csv
+
+11. Answer:
+    - did asymmetry change team organization?
+    - did fast players take more coverage/reception?
+    - did powerful/tall players take more attacks?
+    - robust across seeds?
+    - behavior follows capability after slot permutation?
+
+Do not overclaim beyond this simulator.
+
+
+======================================================================
+PROMPT 10 — WORKSHOP DEMO AND PRESENTATION EXPORT
+======================================================================
+
+Continue from Prompt 9.
+Do not change training unless fixing a demonstrated bug.
+
+1. Create:
+       scripts/demo_workshop.py
+
+Options:
+       --policy random|chaser|tactical|ppo-a|ppo-b|ppo-heterogeneous
+       --opponent random|chaser|tactical|ppo-a|ppo-b
+       --seed
+       --speed
+       --show-overlays
+       --checkpoint
+
+2. Controls:
+       SPACE pause/resume
+       RIGHT single-step
+       R reset
+       N next scenario
+       1 Random
+       2 BallChaser
+       3 Tactical
+       4 homogeneous PPO
+       5 heterogeneous PPO
+   Overlays:
+       C coverage
+       H role/player info
+       M movement vectors/envelopes
+       B ball target/reach
+       T tactical phase
+   Show a small key legend.
+
+3. Deterministic workshop scenarios:
+   SCENARIO 1 serve receive
+       Question: where should the three players move?
+   SCENARIO 2 after first contact
+       Question: what should the other two do?
+   SCENARIO 3 attack target
+       Question: where should the ball go?
+   SCENARIO 4 PPO replay
+       Show learned policy from same/similar state.
+   SCENARIO 5 player types
+       Show small/fast + balanced + tall/powerful learned organization.
+   Store scenario definitions in config rather than GUI code.
+
+4. Side-by-side replay export:
+   same initial scenario with Tactical3v3Policy, PPO-A, and PPO-B.
+   Support static multi-frame PNG always.
+   Optionally MP4/GIF if codec support is reliable.
+
+5. Create:
+       scripts/export_workshop_figures.py
+   Regenerate figures from saved evaluation data WITHOUT retraining.
+
+   Recommended figures:
+       1. 3v3 court + tactical reception
+       2. receive -> support/set -> attack transition
+       3. PPO training curve
+       4. PPO vs tactical phase-conditioned positions
+       5. contact usage / role matrix
+       6. defensive coverage
+       7. attack target comparison
+       8. heterogeneous player role shift
+
+   Export high-resolution PNG plus SVG/PDF where practical.
+   Keep court orientation and player visual identity consistent.
+
+6. Result manifest:
+       outputs/workshop/result_manifest.json
+   For each figure/result include source data, checkpoint, seed(s), evaluation N,
+   generation date, and generating script.
+
+7. README reproduction commands for:
+       tests
+       baseline evaluation
+       paired PPO training
+       robust paired PPO checkpoint selection
+       tactical evaluation
+       player-type experiment
+       workshop demo
+       figure export
+
+8. Final validation:
+   - pytest;
+   - headless demo smoke test;
+   - regenerate workshop figures;
+   - verify checkpoint paths;
+   - verify plots are data-generated, not manually typed;
+   - workshop demo must never trigger training.
+
+Report final checkpoint paths, evaluation data, figure paths, demo command, and limitations.
+
+
+======================================================================
+PROJECT-WIDE RULES
+======================================================================
+
+1. Physics/configuration stays separate from PPO training.
+2. Movement, passing, and attacking capability parameters remain editable.
+3. Use canonical team-local coordinates.
+4. Use Stable-Baselines3 PPO.
+5. Two centralized PPO agents each control one 3-player team and always train against
+   each other using balanced alternating update blocks.
+6. PPO action space stays continuous and normalized to [-1,1].
+7. Use only +1.00 for scoring, +0.02 per successful legal contact, -0.50 for being
+   scored on, and 0.00 for a scoreless 120-second timeout. Add no other reward shaping.
+8. Hand-coded tactics are baseline/evaluation reference, not teacher labels.
+9. Use fixed evaluation seeds and multiple training seeds.
+10. Evaluate tactics by rally phase, not only win rate.
+11. Permute player capability assignments in heterogeneous experiments.
+12. Fix simulator exploits instead of hiding them with ad hoc reward penalties.
+13. Respect every verification gate before proceeding.
+14. Preserve headless training/HPC compatibility.
+15. Workshop demo uses saved policies/results and never retrains live.
+16. One Gymnasium episode is one rally and ends on a score or truncates at 120 seconds.
+17. PPO decisions occur every 0.5 simulated seconds and are held across SIM_DT substeps.
+18. Serving team is sampled randomly per seeded reset. The serving PPO chooses its
+    formation first and designates an enforced backline server; the receiving PPO then
+    chooses its formation.

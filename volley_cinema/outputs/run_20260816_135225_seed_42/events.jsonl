@@ -1,0 +1,6 @@
+{"attacker": "B1", "event": "roles_assigned", "impact": [0.5, 13.5], "phase": "INITIAL DELAY", "receiver": "B3", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [0.5, 13.5], "target_cell": [0, 4], "team": "A", "velocity": 1.25}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "B3", "success": true, "team": "B"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}

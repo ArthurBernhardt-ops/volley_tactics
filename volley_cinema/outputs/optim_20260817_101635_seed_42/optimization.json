@@ -1,0 +1,918 @@
+{
+  "algorithm": "scipy.optimize.least_squares",
+  "objective": "maximize score.A - score.B",
+  "seed": 42,
+  "target_score": 500,
+  "epochs": 5,
+  "team_a_profiles": [
+    "normal",
+    "tall",
+    "normal"
+  ],
+  "team_b_profiles": [
+    "normal",
+    "normal",
+    "normal"
+  ],
+  "team_b_positions": [
+    [
+      7.0,
+      15.0
+    ],
+    [
+      4.0,
+      10.8
+    ],
+    [
+      2.0,
+      15.0
+    ]
+  ],
+  "initial_team_a_positions": [
+    [
+      2.0,
+      8.8
+    ],
+    [
+      4.5,
+      8.8
+    ],
+    [
+      7.0,
+      8.8
+    ]
+  ],
+  "optimized_team_a_positions": [
+    [
+      2.0,
+      8.8
+    ],
+    [
+      4.5,
+      8.8
+    ],
+    [
+      7.0,
+      8.8
+    ]
+  ],
+  "initial_score": {
+    "A": 79,
+    "B": 500
+  },
+  "initial_score_difference": -421,
+  "optimized_score": {
+    "A": 79,
+    "B": 500
+  },
+  "optimized_score_difference": -421,
+  "score_difference_improvement": 0,
+  "game_evaluations": 9,
+  "epoch_results": [
+    {
+      "epoch": 1,
+      "current_team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "current_score": {
+        "A": 79,
+        "B": 500
+      },
+      "current_score_difference": -421,
+      "best_score_difference": -421,
+      "scoring_impacts": 579,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "plot": "epoch_001.png",
+      "solver": {
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 2,
+        "njev": 1,
+        "cost": 424120.5,
+        "optimality": 62628.0
+      }
+    },
+    {
+      "epoch": 2,
+      "current_team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "current_score": {
+        "A": 79,
+        "B": 500
+      },
+      "current_score_difference": -421,
+      "best_score_difference": -421,
+      "scoring_impacts": 579,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "plot": "epoch_002.png",
+      "solver": {
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 2,
+        "njev": 1,
+        "cost": 424120.5,
+        "optimality": 62628.0
+      }
+    },
+    {
+      "epoch": 3,
+      "current_team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "current_score": {
+        "A": 79,
+        "B": 500
+      },
+      "current_score_difference": -421,
+      "best_score_difference": -421,
+      "scoring_impacts": 579,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "plot": "epoch_003.png",
+      "solver": {
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 2,
+        "njev": 1,
+        "cost": 424120.5,
+        "optimality": 62628.0
+      }
+    },
+    {
+      "epoch": 4,
+      "current_team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "current_score": {
+        "A": 79,
+        "B": 500
+      },
+      "current_score_difference": -421,
+      "best_score_difference": -421,
+      "scoring_impacts": 579,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "plot": "epoch_004.png",
+      "solver": {
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 2,
+        "njev": 1,
+        "cost": 424120.5,
+        "optimality": 62628.0
+      }
+    },
+    {
+      "epoch": 5,
+      "current_team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "current_score": {
+        "A": 79,
+        "B": 500
+      },
+      "current_score_difference": -421,
+      "best_score_difference": -421,
+      "scoring_impacts": 579,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "plot": "epoch_005.png",
+      "solver": {
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 2,
+        "njev": 1,
+        "cost": 424120.5,
+        "optimality": 62628.0
+      }
+    }
+  ],
+  "solver_epochs": [
+    {
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 2,
+      "njev": 1,
+      "cost": 424120.5,
+      "optimality": 62628.0
+    },
+    {
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 2,
+      "njev": 1,
+      "cost": 424120.5,
+      "optimality": 62628.0
+    },
+    {
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 2,
+      "njev": 1,
+      "cost": 424120.5,
+      "optimality": 62628.0
+    },
+    {
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 2,
+      "njev": 1,
+      "cost": 424120.5,
+      "optimality": 62628.0
+    },
+    {
+      "success": false,
+      "status": 0,
+      "message": "The maximum number of function evaluations is exceeded.",
+      "nfev": 2,
+      "njev": 1,
+      "cost": 424120.5,
+      "optimality": 62628.0
+    }
+  ],
+  "evaluations": [
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.8
+        ],
+        [
+          4.5,
+          8.8
+        ],
+        [
+          7.0,
+          8.8
+        ]
+      ],
+      "score": {
+        "A": 79,
+        "B": 500
+      },
+      "score_difference": -421,
+      "simulated_seconds": 5345.78333334,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57696782641227,
+          "average_coverage_fraction": 0.45156750402978113,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 1,
+      "epoch": 0,
+      "total_epochs": 5,
+      "step": 1
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 79,
+        "B": 500
+      },
+      "score_difference": -421,
+      "simulated_seconds": 5345.78333334,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 2,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 1
+    },
+    {
+      "team_a_positions": [
+        [
+          2.5,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 76,
+        "B": 500
+      },
+      "score_difference": -424,
+      "simulated_seconds": 5188.083333342,
+      "area_coverage": {
+        "A": {
+          "samples": 20753,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.39460126246808,
+          "average_coverage_fraction": 0.4493160649687417,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 20753,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.94219823639956,
+          "average_coverage_fraction": 0.8758296078567847,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 3,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 2
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.8
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 79,
+        "B": 500
+      },
+      "score_difference": -421,
+      "simulated_seconds": 5345.78333334,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.57701833146278,
+          "average_coverage_fraction": 0.45156812754892317,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 4,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 3
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          5.0,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 74,
+        "B": 500
+      },
+      "score_difference": -426,
+      "simulated_seconds": 5247.866666674,
+      "area_coverage": {
+        "A": {
+          "samples": 20992,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.484043445121955,
+          "average_coverage_fraction": 0.45042028944595003,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 20992,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.82782583841464,
+          "average_coverage_fraction": 0.8744176029433905,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 5,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 4
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.8
+        ],
+        [
+          7.0,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 79,
+        "B": 500
+      },
+      "score_difference": -421,
+      "simulated_seconds": 5345.78333334,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.54263748597082,
+          "average_coverage_fraction": 0.4511436726663064,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 6,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 5
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.5,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 74,
+        "B": 500
+      },
+      "score_difference": -426,
+      "simulated_seconds": 5247.733333341,
+      "area_coverage": {
+        "A": {
+          "samples": 20991,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.61303606307465,
+          "average_coverage_fraction": 0.4520127909021562,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 20991,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.81045209851843,
+          "average_coverage_fraction": 0.8742031123273879,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 7,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 6
+    },
+    {
+      "team_a_positions": [
+        [
+          2.0,
+          8.79999999912
+        ],
+        [
+          4.5,
+          8.79999999912
+        ],
+        [
+          7.0,
+          8.8
+        ]
+      ],
+      "score": {
+        "A": 79,
+        "B": 500
+      },
+      "score_difference": -421,
+      "simulated_seconds": 5345.78333334,
+      "area_coverage": {
+        "A": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 36.617663673774786,
+          "average_coverage_fraction": 0.45206992189845413,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 21384,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.77972128694351,
+          "average_coverage_fraction": 0.8738237195918952,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 8,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 7
+    },
+    {
+      "team_a_positions": [
+        [
+          0.41024165707710036,
+          8.001283241393411
+        ],
+        [
+          0.7022439585730731,
+          8.79999999912
+        ],
+        [
+          0.9942462600690449,
+          8.79999999912
+        ]
+      ],
+      "score": {
+        "A": 58,
+        "B": 500
+      },
+      "score_difference": -442,
+      "simulated_seconds": 5039.550000011,
+      "area_coverage": {
+        "A": {
+          "samples": 20159,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 23.999422590406272,
+          "average_coverage_fraction": 0.29628916778279346,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        },
+        "B": {
+          "samples": 20159,
+          "court_area_m2": 81.0,
+          "average_covered_area_m2": 70.61058981100253,
+          "average_coverage_fraction": 0.8717356766790435,
+          "coverage_model": {
+            "movement_horizon_seconds": 1.0,
+            "forward_speed_mps": 4.0,
+            "lateral_speed_mps": 3.2,
+            "backward_speed_mps": 2.4,
+            "reach": "player maximum contact radius"
+          }
+        }
+      },
+      "evaluation": 9,
+      "epoch": 1,
+      "total_epochs": 5,
+      "step": 8
+    }
+  ]
+}

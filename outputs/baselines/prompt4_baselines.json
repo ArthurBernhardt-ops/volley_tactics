@@ -1,0 +1,272 @@
+{
+  "chaser_A_vs_random_B": {
+    "contact_usage": {
+      "1": 865,
+      "2": 2,
+      "3": 0
+    },
+    "mean_rally_seconds": 1.4749999999999863,
+    "mean_rally_steps": 29.5,
+    "mean_successful_contacts": 0.4345,
+    "rallies": 2000,
+    "successful_contacts": 869,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.8566416639684942,
+        0.8859320528542536
+      ],
+      "B": [
+        0.11406794714574633,
+        0.1433583360315058
+      ]
+    },
+    "win_rates": {
+      "A": 0.872,
+      "B": 0.128,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 1744,
+      "B": 256
+    }
+  },
+  "chaser_A_vs_tactical_B": {
+    "contact_usage": {
+      "1": 993,
+      "2": 0,
+      "3": 2000
+    },
+    "mean_rally_seconds": 3.196849999999953,
+    "mean_rally_steps": 63.937,
+    "mean_successful_contacts": 3.4965,
+    "rallies": 2000,
+    "successful_contacts": 6993,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        1.0842021724855044e-19,
+        0.001917047281252934
+      ],
+      "B": [
+        0.9980829527187469,
+        0.9999999999999998
+      ]
+    },
+    "win_rates": {
+      "A": 0.0,
+      "B": 1.0,
+      "draw": 0.0
+    },
+    "wins": {
+      "B": 2000
+    }
+  },
+  "random_A_vs_chaser_B": {
+    "contact_usage": {
+      "1": 892,
+      "2": 1,
+      "3": 0
+    },
+    "mean_rally_seconds": 1.4802499999999859,
+    "mean_rally_steps": 29.605,
+    "mean_successful_contacts": 0.447,
+    "rallies": 2000,
+    "successful_contacts": 894,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.11311861187744655,
+        0.14231150539436807
+      ],
+      "B": [
+        0.8576884946056319,
+        0.8868813881225533
+      ]
+    },
+    "win_rates": {
+      "A": 0.127,
+      "B": 0.873,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 254,
+      "B": 1746
+    }
+  },
+  "random_A_vs_tactical_B": {
+    "contact_usage": {
+      "1": 1,
+      "2": 0,
+      "3": 745
+    },
+    "mean_rally_seconds": 1.7870500000000051,
+    "mean_rally_steps": 35.741,
+    "mean_successful_contacts": 1.118,
+    "rallies": 2000,
+    "successful_contacts": 2236,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.09986032758661222,
+        0.12762346700907756
+      ],
+      "B": [
+        0.8723765329909224,
+        0.9001396724133878
+      ]
+    },
+    "win_rates": {
+      "A": 0.113,
+      "B": 0.887,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 226,
+      "B": 1774
+    }
+  },
+  "tactical_A_vs_chaser_B": {
+    "contact_usage": {
+      "1": 987,
+      "2": 0,
+      "3": 2000
+    },
+    "mean_rally_seconds": 3.1941499999999516,
+    "mean_rally_steps": 63.883,
+    "mean_successful_contacts": 3.4935,
+    "rallies": 2000,
+    "successful_contacts": 6987,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.9980829527187469,
+        0.9999999999999998
+      ],
+      "B": [
+        1.0842021724855044e-19,
+        0.001917047281252934
+      ]
+    },
+    "win_rates": {
+      "A": 1.0,
+      "B": 0.0,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 2000
+    }
+  },
+  "tactical_A_vs_random_B": {
+    "contact_usage": {
+      "1": 0,
+      "2": 0,
+      "3": 761
+    },
+    "mean_rally_seconds": 1.7850500000000031,
+    "mean_rally_steps": 35.701,
+    "mean_successful_contacts": 1.1415,
+    "rallies": 2000,
+    "successful_contacts": 2283,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.8576884946056319,
+        0.8868813881225533
+      ],
+      "B": [
+        0.11311861187744655,
+        0.14231150539436807
+      ]
+    },
+    "win_rates": {
+      "A": 0.873,
+      "B": 0.127,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 1746,
+      "B": 254
+    }
+  },
+  "tactical_A_vs_tactical_B": {
+    "contact_usage": {
+      "1": 0,
+      "2": 0,
+      "3": 2000
+    },
+    "mean_rally_seconds": 3.3999999999998938,
+    "mean_rally_steps": 68.0,
+    "mean_successful_contacts": 3.0,
+    "rallies": 2000,
+    "successful_contacts": 6000,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.46962740321749985,
+        0.5134051865862813
+      ],
+      "B": [
+        0.4865948134137185,
+        0.5303725967825
+      ]
+    },
+    "win_rates": {
+      "A": 0.4915,
+      "B": 0.5085,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 983,
+      "B": 1017
+    }
+  },
+  "tactical_A_vs_tactical_B_repeat_7": {
+    "contact_usage": {
+      "1": 0,
+      "2": 0,
+      "3": 2000
+    },
+    "mean_rally_seconds": 3.3999999999998938,
+    "mean_rally_steps": 68.0,
+    "mean_successful_contacts": 3.0,
+    "rallies": 2000,
+    "successful_contacts": 6000,
+    "termination_reasons": {
+      "ball_landed_in": 2000
+    },
+    "win_rate_95ci": {
+      "A": [
+        0.46863010699531177,
+        0.5124063169030318
+      ],
+      "B": [
+        0.48759368309696793,
+        0.5313698930046881
+      ]
+    },
+    "win_rates": {
+      "A": 0.4905,
+      "B": 0.5095,
+      "draw": 0.0
+    },
+    "wins": {
+      "A": 981,
+      "B": 1019
+    }
+  }
+}

@@ -1,0 +1,5 @@
+pair_policy,chaser,current_ppo_a,current_ppo_b,random,seed_000_round_0002_ppo_a,seed_000_round_0002_ppo_b,seed_000_round_0003_ppo_a,seed_000_round_0003_ppo_b,tactical
+round_0003/ppo_a,0.0,,0.5,0.0,0.5,0.5,,,0.0
+round_0003/ppo_b,0.0,0.5,,0.0,0.5,0.5,,,0.0
+round_0004/ppo_a,0.5,,0.5,0.5,1.0,1.0,1.0,1.0,0.5
+round_0004/ppo_b,0.5,0.5,,0.5,1.0,1.0,1.0,1.0,0.5

@@ -1,0 +1,7 @@
+{
+  "observation_high": 1.0,
+  "observation_low": -1.0,
+  "observation_normalization": "intrinsic fixed feature scaling",
+  "reward_normalization": false,
+  "vec_normalize_enabled": false
+}

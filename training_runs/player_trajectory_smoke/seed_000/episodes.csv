@@ -1,0 +1,2 @@
+epoch,reward,won,lost,draw,rally_seconds,learner_side,initially_receiving,opponent_id,opponent_type,opponent_snapshot_epoch,points_scored,points_conceded,successful_contacts,successful_passes,successful_attacks,illegal_contacts,balls_landing_in_court,termination_reason
+1,-0.5,0,1,0,5.0,B,1,current_epoch_0001,current_policy,1,0,1,0.0,0,0,0,1,ball_landed_in

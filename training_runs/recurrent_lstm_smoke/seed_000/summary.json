@@ -1,0 +1,16 @@
+{
+  "final_model": "training_runs/recurrent_lstm_smoke/seed_000/final_main.zip",
+  "main_policy_reset": false,
+  "opponent_sample_counts": {
+    "current_policy": 5,
+    "historical_snapshot": 20,
+    "latest_snapshot": 35,
+    "random_policy": 7
+  },
+  "opponent_snapshots": 3,
+  "output_directory": "training_runs/recurrent_lstm_smoke/seed_000",
+  "runtime_seconds": 8.131620911881328,
+  "training_epochs": 10,
+  "training_steps": 640,
+  "trajectory_directory": "training_runs/recurrent_lstm_smoke/seed_000/trajectories"
+}

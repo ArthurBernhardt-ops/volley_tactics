@@ -1,0 +1,104 @@
+{
+  "seed": 42,
+  "simulated_seconds": 7.999999999999977,
+  "phase": "PASS TO SETTER",
+  "score": {
+    "A": 0,
+    "B": 0
+  },
+  "completed_attacks": 1,
+  "successful_receives": 1,
+  "event_count": 6,
+  "players": {
+    "A1": {
+      "team": "A",
+      "default_position": [
+        2.0,
+        5.2
+      ],
+      "final_position": [
+        2.0,
+        5.2
+      ],
+      "target_position": [
+        2.0,
+        5.2
+      ]
+    },
+    "A2": {
+      "team": "A",
+      "default_position": [
+        4.5,
+        3.2
+      ],
+      "final_position": [
+        4.5,
+        3.2
+      ],
+      "target_position": [
+        4.5,
+        3.2
+      ]
+    },
+    "A3": {
+      "team": "A",
+      "default_position": [
+        7.0,
+        5.2
+      ],
+      "final_position": [
+        7.0,
+        5.2
+      ],
+      "target_position": [
+        7.0,
+        5.2
+      ]
+    },
+    "B1": {
+      "team": "B",
+      "default_position": [
+        7.0,
+        12.8
+      ],
+      "final_position": [
+        7.0,
+        9.85
+      ],
+      "target_position": [
+        7.0,
+        9.85
+      ]
+    },
+    "B2": {
+      "team": "B",
+      "default_position": [
+        4.5,
+        14.8
+      ],
+      "final_position": [
+        4.5,
+        10.15
+      ],
+      "target_position": [
+        4.5,
+        10.15
+      ]
+    },
+    "B3": {
+      "team": "B",
+      "default_position": [
+        2.0,
+        12.8
+      ],
+      "final_position": [
+        0.5,
+        13.5
+      ],
+      "target_position": [
+        0.5,
+        13.5
+      ]
+    }
+  }
+}

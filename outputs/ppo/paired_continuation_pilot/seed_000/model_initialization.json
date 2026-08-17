@@ -1,0 +1,6 @@
+{
+  "independent_models": true,
+  "ppo_a_seed": 101,
+  "ppo_b_seed": 202,
+  "resume_pair": "outputs/ppo/paired_homogeneous_pilot/seed_000/checkpoints/round_0002"
+}

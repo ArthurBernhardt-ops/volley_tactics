@@ -1,0 +1,15 @@
+{"attacker": "B1", "event": "roles_assigned", "impact": [0.5, 13.5], "phase": "INITIAL DELAY", "receiver": "B3", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A2", "duration": 1.5, "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [0.5, 13.5], "target_cell": [0, 4], "team": "A"}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 1.5568322016840017, "event": "receive", "fail_probability": 1.0, "phase": "RECEIVE", "player": "B3", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 1, "B": 0}, "winner": "A"}
+{"event": "state", "phase": "RESET TO DEFAULT", "state": "RESET TO DEFAULT"}
+{"attacker": "B2", "event": "roles_assigned", "impact": [6.5, 17.5], "phase": "RESET TO DEFAULT", "receiver": "B1", "setter": "B3", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A2", "duration": 1.5, "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 17.5], "target_cell": [6, 8], "team": "A"}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 3.131020043776578, "event": "receive", "fail_probability": 1.0, "phase": "RECEIVE", "player": "B1", "success": false, "team": "B"}
+{"event": "state", "phase": "POINT", "state": "POINT"}
+{"event": "point", "phase": "POINT", "score": {"A": 2, "B": 0}, "winner": "A"}

@@ -1,0 +1,7 @@
+{
+  "balanced": true,
+  "paired_round": 2,
+  "ppo_a_timesteps": 2048,
+  "ppo_b_timesteps": 2048,
+  "training_opponent_rule": "current PPO-A versus current PPO-B only"
+}

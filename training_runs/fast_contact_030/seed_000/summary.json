@@ -1,0 +1,16 @@
+{
+  "final_model": "training_runs/fast_contact_030/seed_000/final_main.zip",
+  "main_policy_reset": false,
+  "opponent_sample_counts": {
+    "current_policy": 2220,
+    "historical_snapshot": 6536,
+    "latest_snapshot": 10758,
+    "random_policy": 2172
+  },
+  "opponent_snapshots": 6,
+  "output_directory": "training_runs/fast_contact_030/seed_000",
+  "runtime_seconds": 965.2293926118873,
+  "training_epochs": 100,
+  "training_steps": 204800,
+  "trajectory_directory": "training_runs/fast_contact_030/seed_000/trajectories"
+}

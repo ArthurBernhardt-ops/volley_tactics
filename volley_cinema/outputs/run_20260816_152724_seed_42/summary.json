@@ -1,0 +1,105 @@
+{
+  "seed": 42,
+  "simulated_seconds": 13.5,
+  "phase": "START BALL / RECEIVE PREPARATION",
+  "score": {
+    "A": 0,
+    "B": 2
+  },
+  "completed_attacks": 0,
+  "started_rallies": 3,
+  "successful_receives": 2,
+  "event_count": 35,
+  "players": {
+    "A1": {
+      "team": "A",
+      "default_position": [
+        2.0,
+        3.0
+      ],
+      "final_position": [
+        2.0,
+        3.0
+      ],
+      "target_position": [
+        2.0,
+        3.0
+      ]
+    },
+    "A2": {
+      "team": "A",
+      "default_position": [
+        4.5,
+        7.2
+      ],
+      "final_position": [
+        5.05215713847412,
+        7.006745001534057
+      ],
+      "target_position": [
+        6.5,
+        6.5
+      ]
+    },
+    "A3": {
+      "team": "A",
+      "default_position": [
+        7.0,
+        3.0
+      ],
+      "final_position": [
+        7.0,
+        3.0
+      ],
+      "target_position": [
+        7.0,
+        3.0
+      ]
+    },
+    "B1": {
+      "team": "B",
+      "default_position": [
+        7.0,
+        15.0
+      ],
+      "final_position": [
+        7.0,
+        15.0
+      ],
+      "target_position": [
+        7.0,
+        15.0
+      ]
+    },
+    "B2": {
+      "team": "B",
+      "default_position": [
+        4.5,
+        10.8
+      ],
+      "final_position": [
+        4.5,
+        10.8
+      ],
+      "target_position": [
+        4.5,
+        10.8
+      ]
+    },
+    "B3": {
+      "team": "B",
+      "default_position": [
+        2.0,
+        15.0
+      ],
+      "final_position": [
+        2.0,
+        15.0
+      ],
+      "target_position": [
+        2.0,
+        15.0
+      ]
+    }
+  }
+}

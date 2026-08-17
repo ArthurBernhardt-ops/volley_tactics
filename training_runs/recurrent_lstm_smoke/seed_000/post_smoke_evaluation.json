@@ -1,0 +1,39 @@
+{
+  "draws": 0,
+  "losses": 4,
+  "mean_rally_seconds": 3.762499999999995,
+  "points_conceded": 4,
+  "points_scored": 4,
+  "rallies": 8,
+  "side_receive_splits": {
+    "side_A|initially_receiving_0": {
+      "games": 2,
+      "win_rate": 1.0,
+      "wins": 2
+    },
+    "side_A|initially_receiving_1": {
+      "games": 2,
+      "win_rate": 0.0,
+      "wins": 0
+    },
+    "side_B|initially_receiving_0": {
+      "games": 2,
+      "win_rate": 1.0,
+      "wins": 2
+    },
+    "side_B|initially_receiving_1": {
+      "games": 2,
+      "win_rate": 0.0,
+      "wins": 0
+    }
+  },
+  "successful_attacks": 0,
+  "successful_contacts": 0,
+  "successful_passes": 0,
+  "termination_reasons": {
+    "ball_landed_in": 8
+  },
+  "timeout_rate": 0.0,
+  "win_rate": 0.5,
+  "wins": 4
+}

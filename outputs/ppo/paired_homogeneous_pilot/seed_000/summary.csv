@@ -1,0 +1,3 @@
+mean_rally_seconds,paired_round,ppo_a_score_rate,ppo_a_timesteps,ppo_a_vs_chaser_score_rate,ppo_a_vs_random_score_rate,ppo_a_vs_tactical_score_rate,ppo_b_score_rate,ppo_b_timesteps,ppo_b_vs_chaser_score_rate,ppo_b_vs_random_score_rate,ppo_b_vs_tactical_score_rate,selection_score,timeout_rate
+0.5499999999999999,1,0.5,1024,0.0,0.0,0.0,0.5,1024,0.0,0.0,0.0,0.5,0.0
+0.65,2,0.5,2048,0.0,0.0,0.0,0.5,2048,0.0,0.0,0.0,0.5,0.0

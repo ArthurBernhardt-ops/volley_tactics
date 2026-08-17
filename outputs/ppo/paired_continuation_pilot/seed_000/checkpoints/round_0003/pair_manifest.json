@@ -1,0 +1,203 @@
+{
+  "balanced": true,
+  "exploit_diagnostics": [
+    {
+      "classification": "policy_degeneracy",
+      "evidence": {
+        "mean_successful_contacts_both_teams": 0.0,
+        "serve_failure_rate": 1.0,
+        "serve_score_asymmetry": 1.0
+      },
+      "name": "degenerate_serve_loop",
+      "reward_changed": false
+    },
+    {
+      "classification": "policy_degeneracy_or_rule_bug_review",
+      "evidence": {
+        "rate": 1.0,
+        "reason": "serve_failed_to_cross_net"
+      },
+      "name": "repetitive_rule_outcome",
+      "reward_changed": false
+    }
+  ],
+  "models": {
+    "ppo_a": {
+      "evaluation_side_serve_splits": {
+        "ppo_a|side_A|serving_0": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_a|side_A|serving_1": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_B|serving_0": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_a|side_B|serving_1": {
+          "rallies": 1,
+          "score_rate": 0.0
+        }
+      },
+      "path": "/home/arthur/MNT-Cluster/Cluster_ab76qesa/scratch/__temp/volley_tactics/outputs/ppo/paired_continuation_pilot/seed_000/checkpoints/round_0003/ppo_a.zip",
+      "reward_components": {
+        "conceded_mean": -0.23796791443850268,
+        "conceded_sum": -44.5,
+        "contact_mean": 0.0,
+        "contact_sum": 0.0,
+        "scoring_mean": 0.5240641711229946,
+        "scoring_sum": 98.0
+      },
+      "seed": 101,
+      "timesteps": 2560,
+      "training_side_serve_splits": {
+        "side_A|serving_0": {
+          "episodes": 60,
+          "score_rate": 0.65
+        },
+        "side_A|serving_1": {
+          "episodes": 33,
+          "score_rate": 0.42424242424242425
+        },
+        "side_B|serving_0": {
+          "episodes": 56,
+          "score_rate": 0.625
+        },
+        "side_B|serving_1": {
+          "episodes": 38,
+          "score_rate": 0.2631578947368421
+        }
+      }
+    },
+    "ppo_b": {
+      "evaluation_side_serve_splits": {
+        "ppo_b|side_A|serving_0": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_A|serving_1": {
+          "rallies": 1,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_B|serving_0": {
+          "rallies": 1,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_B|serving_1": {
+          "rallies": 1,
+          "score_rate": 0.0
+        }
+      },
+      "path": "/home/arthur/MNT-Cluster/Cluster_ab76qesa/scratch/__temp/volley_tactics/outputs/ppo/paired_continuation_pilot/seed_000/checkpoints/round_0003/ppo_b.zip",
+      "reward_components": {
+        "conceded_mean": -0.26052631578947366,
+        "conceded_sum": -49.5,
+        "contact_mean": 0.0002105263157894737,
+        "contact_sum": 0.04,
+        "scoring_mean": 0.4789473684210526,
+        "scoring_sum": 91.0
+      },
+      "seed": 202,
+      "timesteps": 2560,
+      "training_side_serve_splits": {
+        "side_A|serving_0": {
+          "episodes": 52,
+          "score_rate": 0.6538461538461539
+        },
+        "side_A|serving_1": {
+          "episodes": 39,
+          "score_rate": 0.38461538461538464
+        },
+        "side_B|serving_0": {
+          "episodes": 48,
+          "score_rate": 0.5833333333333334
+        },
+        "side_B|serving_1": {
+          "episodes": 51,
+          "score_rate": 0.27450980392156865
+        }
+      }
+    }
+  },
+  "paired_evaluation": {
+    "diagnostic_counts": {
+      "clipped_target_events": 0,
+      "clustered_formation_rate": 0.0,
+      "server_backline_violations": 0,
+      "setup_boundary_value_rate": 0.0,
+      "target_clipping_rate": 0.0,
+      "target_events": 4,
+      "unique_realized_serve_targets": 4
+    },
+    "mean_decisions_per_rally": 2.0,
+    "mean_rally_seconds": 0.7000000000000001,
+    "mean_successful_contacts": {
+      "ppo_a": 0.0,
+      "ppo_b": 0.0
+    },
+    "physical_side_and_serve_splits": {
+      "ppo_a|side_A|serving_0": {
+        "rallies": 1,
+        "score_rate": 1.0
+      },
+      "ppo_a|side_A|serving_1": {
+        "rallies": 1,
+        "score_rate": 0.0
+      },
+      "ppo_a|side_B|serving_0": {
+        "rallies": 1,
+        "score_rate": 1.0
+      },
+      "ppo_a|side_B|serving_1": {
+        "rallies": 1,
+        "score_rate": 0.0
+      },
+      "ppo_b|side_A|serving_0": {
+        "rallies": 1,
+        "score_rate": 1.0
+      },
+      "ppo_b|side_A|serving_1": {
+        "rallies": 1,
+        "score_rate": 0.0
+      },
+      "ppo_b|side_B|serving_0": {
+        "rallies": 1,
+        "score_rate": 1.0
+      },
+      "ppo_b|side_B|serving_1": {
+        "rallies": 1,
+        "score_rate": 0.0
+      }
+    },
+    "ppo_a_score_rate": 0.5,
+    "ppo_a_scores": 2,
+    "ppo_b_score_rate": 0.5,
+    "ppo_b_scores": 2,
+    "rallies": 4,
+    "successful_contacts": {},
+    "termination_reasons": {
+      "serve_failed_to_cross_net": 4
+    },
+    "timeout_rate": 0.0,
+    "timeouts": 0
+  },
+  "paired_round": 3,
+  "per_policy_timesteps": 2560,
+  "ppo_a_timesteps": 2560,
+  "ppo_b_timesteps": 2560,
+  "robustness_components": {
+    "earlier_pair_mean_score_rate": 0.5,
+    "non_timeout_rate": 1.0,
+    "paired_balance": 1.0,
+    "scripted_mean_score_rate": 0.0,
+    "serve_asymmetry": 1.0,
+    "serve_symmetry": 0.0,
+    "side_asymmetry": 0.0,
+    "side_symmetry": 1.0
+  },
+  "seed": 0,
+  "selection_score": 0.5499999999999999,
+  "training_opponent_rule": "current PPO-A versus current PPO-B only"
+}

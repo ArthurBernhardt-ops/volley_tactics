@@ -1,0 +1,475 @@
+[
+  {
+    "earlier_checkpoint_evaluation": {},
+    "paired": {
+      "mean_decisions_per_rally": 3.0,
+      "mean_rally_seconds": 1.3500000000000005,
+      "mean_successful_contacts": {
+        "ppo_a": 0.0,
+        "ppo_b": 0.0
+      },
+      "physical_side_and_serve_splits": {
+        "ppo_a|side_A|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_A|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_a|side_B|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_B|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_A|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_A|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_B|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_B|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        }
+      },
+      "ppo_a_score_rate": 0.5,
+      "ppo_a_scores": 16,
+      "ppo_b_score_rate": 0.5,
+      "ppo_b_scores": 16,
+      "rallies": 32,
+      "successful_contacts": {},
+      "termination_reasons": {
+        "ball_landed_in": 32
+      },
+      "timeout_rate": 0.0,
+      "timeouts": 0
+    },
+    "paired_round": 1,
+    "ppo_a_timesteps": 4096,
+    "ppo_b_timesteps": 4096,
+    "scripted": {
+      "ppo_a_vs_chaser": {
+        "mean_rally_seconds": 1.7750000000000001,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_random": {
+        "mean_rally_seconds": 1.2375000000000003,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 8,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_tactical": {
+        "mean_rally_seconds": 2.324999999999998,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_chaser": {
+        "mean_rally_seconds": 1.7750000000000001,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_random": {
+        "mean_rally_seconds": 1.1968750000000004,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 8,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_tactical": {
+        "mean_rally_seconds": 2.299999999999998,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      }
+    },
+    "selection_rule": "0.5 * paired balance + 0.5 * scripted mean score rate",
+    "selection_score": 0.5833333333333334
+  },
+  {
+    "earlier_checkpoint_evaluation": {
+      "current_a_vs_previous_b": {
+        "mean_decisions_per_rally": 3.0,
+        "mean_rally_seconds": 1.3750000000000004,
+        "mean_successful_contacts": {
+          "ppo_a": 0.0,
+          "ppo_b": 0.0
+        },
+        "physical_side_and_serve_splits": {
+          "ppo_a|side_A|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_a|side_A|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_a|side_B|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_a|side_B|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_b|side_A|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_b|side_A|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_b|side_B|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_b|side_B|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          }
+        },
+        "ppo_a_score_rate": 0.5,
+        "ppo_a_scores": 16,
+        "ppo_b_score_rate": 0.5,
+        "ppo_b_scores": 16,
+        "rallies": 32,
+        "successful_contacts": {},
+        "termination_reasons": {
+          "ball_landed_in": 32
+        },
+        "timeout_rate": 0.0,
+        "timeouts": 0
+      },
+      "current_b_vs_previous_a": {
+        "mean_decisions_per_rally": 3.0,
+        "mean_rally_seconds": 1.3500000000000005,
+        "mean_successful_contacts": {
+          "ppo_a": 0.0,
+          "ppo_b": 0.0
+        },
+        "physical_side_and_serve_splits": {
+          "ppo_a|side_A|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_a|side_A|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_a|side_B|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_a|side_B|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_b|side_A|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_b|side_A|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          },
+          "ppo_b|side_B|serving_0": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "ppo_b|side_B|serving_1": {
+            "rallies": 8,
+            "score_rate": 1.0
+          }
+        },
+        "ppo_a_score_rate": 0.5,
+        "ppo_a_scores": 16,
+        "ppo_b_score_rate": 0.5,
+        "ppo_b_scores": 16,
+        "rallies": 32,
+        "successful_contacts": {},
+        "termination_reasons": {
+          "ball_landed_in": 32
+        },
+        "timeout_rate": 0.0,
+        "timeouts": 0
+      }
+    },
+    "paired": {
+      "mean_decisions_per_rally": 3.0,
+      "mean_rally_seconds": 1.3750000000000004,
+      "mean_successful_contacts": {
+        "ppo_a": 0.0,
+        "ppo_b": 0.0
+      },
+      "physical_side_and_serve_splits": {
+        "ppo_a|side_A|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_A|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_a|side_B|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_a|side_B|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_A|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_A|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        },
+        "ppo_b|side_B|serving_0": {
+          "rallies": 8,
+          "score_rate": 0.0
+        },
+        "ppo_b|side_B|serving_1": {
+          "rallies": 8,
+          "score_rate": 1.0
+        }
+      },
+      "ppo_a_score_rate": 0.5,
+      "ppo_a_scores": 16,
+      "ppo_b_score_rate": 0.5,
+      "ppo_b_scores": 16,
+      "rallies": 32,
+      "successful_contacts": {},
+      "termination_reasons": {
+        "ball_landed_in": 32
+      },
+      "timeout_rate": 0.0,
+      "timeouts": 0
+    },
+    "paired_round": 2,
+    "ppo_a_timesteps": 8192,
+    "ppo_b_timesteps": 8192,
+    "scripted": {
+      "ppo_a_vs_chaser": {
+        "mean_rally_seconds": 2.7749999999999986,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 8,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_random": {
+        "mean_rally_seconds": 1.2312500000000006,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 8,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_a_vs_tactical": {
+        "mean_rally_seconds": 2.3749999999999982,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_chaser": {
+        "mean_rally_seconds": 1.7750000000000001,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_random": {
+        "mean_rally_seconds": 1.1968750000000004,
+        "ppo_score_rate": 0.5,
+        "ppo_scores": 8,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.5
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.5
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      },
+      "ppo_b_vs_tactical": {
+        "mean_rally_seconds": 2.349999999999998,
+        "ppo_score_rate": 0.0,
+        "ppo_scores": 0,
+        "rallies": 16,
+        "side_splits": {
+          "A": {
+            "rallies": 8,
+            "score_rate": 0.0
+          },
+          "B": {
+            "rallies": 8,
+            "score_rate": 0.0
+          }
+        },
+        "termination_reasons": {
+          "ball_landed_in": 16
+        },
+        "timeout_rate": 0.0
+      }
+    },
+    "selection_rule": "0.5 * paired balance + 0.5 * scripted mean score rate",
+    "selection_score": 0.625
+  }
+]

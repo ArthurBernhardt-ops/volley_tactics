@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+.ruff_cache/
+
+*.zip
+*.mp4
+
+# TensorBoard event files
+events.out.tfevents.*
+**/events.out.tfevents.*

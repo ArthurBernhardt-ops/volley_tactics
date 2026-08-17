@@ -1,0 +1,5 @@
+{
+  "observation_normalization": "canonical fixed feature scaling",
+  "reward_normalization": false,
+  "vec_normalize_enabled": false
+}

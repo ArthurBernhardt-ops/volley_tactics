@@ -1,0 +1,31 @@
+{"attacker": "B1", "event": "roles_assigned", "impact": [0.5, 13.5], "phase": "INITIAL DELAY", "receiver": "B3", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [0.5, 13.5], "target_cell": [0, 4], "team": "A", "velocity": 1.25}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "B3", "success": true, "team": "B"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"attacker": "A1", "event": "roles_assigned", "impact": [6.5, 0.5], "phase": "SET TO ATTACKER", "receiver": "A2", "setter": "A3", "team": "A"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "B1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 0.5], "target_cell": [6, 8], "team": "B", "velocity": 1.9166666666666665}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "A2", "success": true, "team": "A"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"attacker": "B1", "event": "roles_assigned", "impact": [0.5, 13.5], "phase": "SET TO ATTACKER", "receiver": "B3", "setter": "B2", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [0.5, 13.5], "target_cell": [0, 4], "team": "A", "velocity": 1.25}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "B3", "success": true, "team": "B"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"attacker": "A1", "event": "roles_assigned", "impact": [6.5, 7.5], "phase": "SET TO ATTACKER", "receiver": "A3", "setter": "A2", "team": "A"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "B1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 7.5], "target_cell": [6, 1], "team": "B", "velocity": 0.75}
+{"event": "state", "phase": "RECEIVE", "state": "RECEIVE"}
+{"distance": 0.0, "event": "receive", "fail_probability": 0.05, "phase": "RECEIVE", "player": "A3", "success": true, "team": "A"}
+{"event": "state", "phase": "PASS TO SETTER", "state": "PASS TO SETTER"}
+{"event": "state", "phase": "SET TO ATTACKER", "state": "SET TO ATTACKER"}
+{"attacker": "B3", "event": "roles_assigned", "impact": [6.5, 15.5], "phase": "SET TO ATTACKER", "receiver": "B2", "setter": "B1", "team": "B"}
+{"event": "state", "phase": "ATTACK / ALL DEFENDERS PREPARE", "state": "ATTACK / ALL DEFENDERS PREPARE"}
+{"attacker": "A1", "event": "attack_launched", "fallback": 0, "phase": "ATTACK / ALL DEFENDERS PREPARE", "target": [6.5, 15.5], "target_cell": [6, 6], "team": "A", "velocity": 1.5833333333333333}

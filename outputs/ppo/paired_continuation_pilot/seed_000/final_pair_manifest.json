@@ -1,0 +1,8 @@
+{
+  "final_ppo_a": "/home/arthur/MNT-Cluster/Cluster_ab76qesa/scratch/__temp/volley_tactics/outputs/ppo/paired_continuation_pilot/seed_000/final_ppo_a.zip",
+  "final_ppo_b": "/home/arthur/MNT-Cluster/Cluster_ab76qesa/scratch/__temp/volley_tactics/outputs/ppo/paired_continuation_pilot/seed_000/final_ppo_b.zip",
+  "selected_paired_round": 4,
+  "selection_is_pair_level": true,
+  "selection_score": 0.7749999999999999,
+  "source_pair_manifest": "/home/arthur/MNT-Cluster/Cluster_ab76qesa/scratch/__temp/volley_tactics/outputs/ppo/paired_continuation_pilot/seed_000/checkpoints/round_0004/pair_manifest.json"
+}
